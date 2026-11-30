@@ -9,38 +9,38 @@ const PORTFOLIO_DATA = {
   },
   skills: [
     {
-      category: "Back-End & Engenharia de Dados",
+      category: "Back-End, IA & Dados",
       icon: "bi bi-database",
       items: [
         { 
-          name: "Python (Flask / Pandas)", 
+          name: "Java & Spring Boot (Security / JWT)", 
           level: "Intermediário", 
-          icon: "devicon-python-plain",
-          desc: "Utilizado na prática para desenvolvimento de APIs básicas (Flask) e análise/raspagem de dados demográficos (Pandas/Plotly) em projetos acadêmicos."
+          icon: "devicon-spring-plain",
+          desc: "Desenvolvimento de APIs REST e microsserviços com Spring Boot, Spring Security, autenticação JWT, HATEOAS e Swagger (API JanoSys Log e AutoBots)."
         },
         { 
-          name: "Java (Fundamentals / Foundations)", 
-          level: "Fundamentos", 
-          icon: "devicon-java-plain",
-          desc: "Conhecimento teórico e prático adquirido em cursos de extensão da Oracle (SENAC), cobrindo Lógica de Programação e Orientação a Objetos (POO)."
+          name: "Python (FastAPI / Flask / IA & Dados)", 
+          level: "Intermediário", 
+          icon: "devicon-python-plain",
+          desc: "APIs REST com FastAPI e Flask, análise de dados (Pandas/Plotly) e aplicações de IA com DSPy, Gemma e Whisper para conversão de Linguagem Natural em SQL."
+        },
+        { 
+          name: "Node.js (Express & TypeScript)", 
+          level: "Intermediário", 
+          icon: "devicon-nodejs-plain",
+          desc: "Construção de APIs e microsserviços assíncronos em TypeScript, integrando mensageria e persistência relacional."
+        },
+        { 
+          name: "SQL (PostgreSQL, MySQL, SQLite) & Prisma", 
+          level: "Intermediário", 
+          icon: "devicon-postgresql-plain",
+          desc: "Modelagem relacional, consultas SQL e padrão Database-per-Service com PostgreSQL 15, MySQL, SQLite e Prisma ORM."
         },
         { 
           name: "Kotlin (Android)", 
           level: "Fundamentos", 
           icon: "devicon-kotlin-plain",
           desc: "Estudo de desenvolvimento mobile nativo para a plataforma Android por meio de curso profissionalizante realizado no SENAI."
-        },
-        { 
-          name: "Node.js (Express & TS)", 
-          level: "Familiar", 
-          icon: "devicon-nodejs-plain",
-          desc: "Estruturação de rotas de APIs e controle de fluxo assíncrono em TypeScript em projetos de avaliação da faculdade."
-        },
-        { 
-          name: "Prisma ORM & SQL (MySQL)", 
-          level: "Intermediário", 
-          icon: "devicon-mysql-plain",
-          desc: "Criação de tabelas, relacionamentos e consultas SQL com MySQL intermediadas pelo Prisma ORM em projetos de avaliação."
         }
       ]
     },
@@ -52,19 +52,19 @@ const PORTFOLIO_DATA = {
           name: "React & Vite", 
           level: "Intermediário", 
           icon: "devicon-react-original",
-          desc: "Desenvolvimento de interfaces dinâmicas (SPAs) e componentização reativa aplicadas nos projetos Aerocode (AV2/AV3) e Akaer."
+          desc: "Desenvolvimento de interfaces dinâmicas (SPAs) e dashboards responsivos aplicados na API JanoSys Log (3º Sem), JanoSys Akaer (2º Sem) e Aerocode."
         },
         { 
           name: "TypeScript", 
           level: "Intermediário", 
           icon: "devicon-typescript-plain",
-          desc: "Uso de tipagem para organização e segurança do código, com aplicação prática em projetos CLI e Web."
+          desc: "Tipagem estática para organização e segurança do código em aplicações Front-End React, CLIs e microsserviços Node.js."
         },
         { 
           name: "JavaScript (ES6+)", 
           level: "Intermediário", 
           icon: "devicon-javascript-plain",
-          desc: "Lógica de programação para web, manipulação básica de DOM, eventos e consumo de APIs utilizando Fetch."
+          desc: "Lógica de programação para web, manipulação de DOM, eventos e consumo de APIs REST utilizando Fetch."
         },
         { 
           name: "HTML5 & CSS3", 
@@ -81,83 +81,173 @@ const PORTFOLIO_DATA = {
       ]
     },
     {
-      category: "Práticas, Nuvem & Metodologias",
+      category: "Arquitetura, DevOps & Metodologias",
       icon: "bi bi-gear-fill",
       items: [
+        { 
+          name: "Docker, Docker Compose & AWS", 
+          level: "Intermediário", 
+          icon: "devicon-docker-plain",
+          desc: "Containerização de serviços Java/Node.js, orquestração multi-container com Docker Compose (redes isoladas e bancos dedicados) e noções de AWS (EC2/RDS)." 
+        },
+        { 
+          name: "Microsserviços & RabbitMQ", 
+          level: "Intermediário", 
+          icon: "bi bi-diagram-3-fill",
+          desc: "Arquitetura distribuída com comunicação assíncrona via filas duráveis (RabbitMQ/amqplib), padrão Observer e isolamento Database-per-Service." 
+        },
         { 
           name: "Metodologia Scrum", 
           level: "Scrum Master Acadêmico", 
           icon: "bi bi-people-fill",
-          desc: "Atuação no papel de Scrum Master facilitando rituais, organizando o backlog e as sprints da equipe na API Akaer do 2º Semestre." 
+          desc: "Experiência como Scrum Master (API Akaer) e Dev Team (API JanoSys Log), atuando com sprints, backlog, DoR/DoD e entregas incrementais." 
         },
         { 
           name: "Git & GitHub", 
           level: "Prático", 
           icon: "devicon-git-plain",
-          desc: "Uso contínuo para controle de versão, histórico de commits e colaboração em equipe utilizando branches." 
-        },
-        { 
-          name: "Docker & AWS", 
-          level: "Familiar", 
-          icon: "devicon-docker-plain",
-          desc: "Estudo e aplicação básica de conteinerização (Dockerfiles) e deploy básico de instâncias na nuvem AWS (EC2/RDS)." 
+          desc: "Uso contínuo para controle de versão, fluxo de branches, pull requests e colaboração em equipe." 
         },
         { 
           name: "Deploy & Hospedagem", 
           level: "Prático", 
           icon: "bi bi-cloud-arrow-up-fill",
-          desc: "Hospedagem e configuração de deploys automáticos de páginas estáticas e SPAs na plataforma Vercel." 
+          desc: "Hospedagem e configuração de deploys automáticos de páginas estáticas e SPAs na Vercel e GitHub Pages." 
         }
       ]
     }
   ],
   projects: [
     {
-      title: "JanoSys Akaer (API FATEC - 2º Semestre)",
-      desc: "Sistema de catalogação, busca e auditoria de normas técnicas de engenharia aeroespacial desenvolvido em parceria com a Akaer. Permite o controle de revisões, histórico de alterações por normas e gerenciamento de permissões baseadas em papéis (RBAC). Atuei como Scrum Master e Desenvolvedor.",
+      title: "JanoSys Log — Gestão e Gamificação de Motoristas (3º Semestre)",
+      desc: "Desafio: No dia a dia de uma transportadora, era comum mais de um operador entrar em contato com o mesmo motorista ao mesmo tempo, além de faltar uma visão clara de quem estava disponível e de quais fretes realmente davam retorno. Solução: Criamos uma plataforma web para gerenciar a disponibilidade dos motoristas em tempo real, acompanhar quem está em rota, ranquear a rentabilidade mensal e engajar os motoristas com um painel de gamificação. Participação: Trabalhei tanto no Back-End (Java/Spring Boot) quanto no Front-End (React/TypeScript). No Back-End, criei o bloqueio de contato em memória com TTL, os endpoints e cálculos de rentabilidade (média, ranking e motoristas negativos), a importação de CSVs otimizada com cache e batch insert, o suporte a dois contatos por motorista e ajustes no Docker. No Front-End, construí os painéis de motoristas em rota e indesejados, o card e o modal de ranking com gráficos, a tela de rentabilidade negativa, a edição rápida de contatos, a integração do bloqueio em tempo real e acertos de responsividade.",
+      stack: ["React", "TypeScript", "Java", "Spring Boot", "MySQL", "Docker"],
+      growth: {
+        hardSkills: [
+          "Consegui resolver um problema real de concorrência criando um lock em memória com TTL no Spring Boot.",
+          "Aprendi na prática a otimizar importações pesadas de CSV usando cache em memória e batch insert.",
+          "Ganhei bem mais segurança transitando entre Front-End (React/TypeScript), Back-End (Java) e ajustes no Docker."
+        ],
+        softSkills: [
+          "Entendi melhor como traduzir a dor de um cliente real de logística em telas e regras que façam sentido no dia a dia.",
+          "Fiquei mais à vontade no trabalho em equipe com Git, lidando com PRs, merges e ajustes de código em conjunto.",
+          "Passei a cuidar mais dos detalhes de usabilidade e responsividade sem perder o ritmo das sprints."
+        ]
+      },
+      links: [
+        { label: "Front-End", url: "https://github.com/Janosys-Log/Front-End", icon: "bi bi-github" },
+        { label: "Back-End", url: "https://github.com/Janosys-Log/Back-End", icon: "bi bi-github" }
+      ]
+    },
+    {
+      title: "CineBridge — Arquitetura de Microsserviços Containerizados",
+      desc: "Desafio: Quando uma aplicação cresce demais em um único bloco, qualquer mudança afeta o sistema todo e fica difícil escalar partes independentes — como profissionais, projetos, recomendações e notificações. Solução: Estruturei o sistema em 4 microsserviços independentes rodando em 9 containers no Docker Compose, trocando mensagens de forma assíncrona pelo RabbitMQ e com um banco PostgreSQL dedicado para cada serviço. Participação: Fiz o projeto inteiro do zero: os serviços de Profissionais, Projetos, Notificações (com padrão Observer) e a API de Recomendação (usando padrões GoF), a comunicação via eventos e RPC no RabbitMQ, a orquestração com redes, volumes e healthchecks no Docker Compose e os testes ponta a ponta.",
+      stack: ["TypeScript", "Node.js", "Docker", "RabbitMQ", "PostgreSQL"],
+      growth: {
+        hardSkills: [
+          "Entendi na prática como separar uma aplicação em microsserviços com bancos independentes (Database-per-Service).",
+          "Trabalhei de verdade com mensageria assíncrona e chamadas RPC usando filas duráveis no RabbitMQ.",
+          "Evoluí bastante na montagem de ambientes completos com Docker Compose, redes isoladas e healthchecks."
+        ],
+        softSkills: [
+          "Desenvolvi mais paciência e método para investigar bugs que atravessam vários serviços ao mesmo tempo.",
+          "Peguei o hábito de validar tudo de ponta a ponta com testes automatizados antes de dar uma entrega como pronta.",
+          "Melhorei minha organização para documentar a arquitetura e facilitar que outra pessoa consiga subir o projeto."
+        ]
+      },
+      github: "https://github.com/Spockchaim/TPII_AV4"
+    },
+    {
+      title: "AutoBots — Microsserviço com Spring Security & JWT",
+      desc: "Desafio: Uma API de gestão automotiva lida com dados sensíveis de empresas, usuários, veículos e serviços, então não basta fazer o CRUD funcionar — cada perfil precisa acessar apenas o que tem permissão. Solução: Construí o microsserviço em Java com Spring Boot adicionando autenticação via Spring Security e JWT, links navegáveis nas respostas (HATEOAS), documentação interativa no Swagger e testes automatizados. Participação: Implementei toda a parte de segurança com Spring Security, tokens JWT e regras de permissão por perfil, corrigi relacionamentos de banco no JPA (ManyToMany/ManyToOne), padronizei os retornos com HATEOAS, configurei o Swagger e montei uma rotina de testes que validou 90 cenários ponta a ponta.",
+      stack: ["Java", "Spring Boot", "Spring Security", "JWT", "HATEOAS", "Swagger"],
+      growth: {
+        hardSkills: [
+          "Deixei de apenas consumir APIs para realmente protegê-las com Spring Security, filtros e tokens JWT.",
+          "Aprofundei meu entendimento sobre relacionamentos no JPA e boas práticas REST com HATEOAS.",
+          "Passei a usar Swagger e testes automatizados como parte natural do desenvolvimento, e não só no final."
+        ],
+        softSkills: [
+          "Fiquei muito mais atento a detalhes, já que um erro pequeno em uma regra de permissão abre brecha de segurança.",
+          "Aprendi a testar cenários inesperados e validar erro por erro com calma até garantir consistência.",
+          "Ganhei confiança para rastrear problemas chatos de mapeamento entre entidades e banco de dados."
+        ]
+      },
+      github: "https://github.com/Spockchaim/DWIII_AV4"
+    },
+    {
+      title: "IA: Linguagem Natural para SQL",
+      desc: "Desafio: Quem não domina SQL normalmente depende de alguém técnico até para fazer consultas simples no banco de dados. Solução: Criamos uma aplicação que entende perguntas comuns em português — enviadas por texto em uma API FastAPI ou por áudio em um bot do Telegram com Whisper — e gera consultas SQL validadas no SQLite usando DSPy e o modelo local Gemma. Participação: Fiquei responsável por organizar e modularizar o código separando o banco de dados do bot, montar e padronizar as tabelas da loja no SQLite, configurar as respostas de áudio com Whisper e estruturar a API REST em FastAPI com Uvicorn.",
+      stack: ["Python", "FastAPI", "DSPy", "Gemma", "Whisper", "SQLite", "Telegram Bot"],
+      growth: {
+        hardSkills: [
+          "Tive meu primeiro contato prático construindo APIs com FastAPI e Uvicorn em Python.",
+          "Aprendi como conectar modelos de IA locais (Gemma, DSPy e Whisper) a uma aplicação real com SQLite.",
+          "Pratiquei refatoração e modularização para deixar bot, API e banco separados e mais fáceis de manter."
+        ],
+        softSkills: [
+          "Saí da zona de conforto para testar ferramentas novas de IA que eu nunca tinha usado antes.",
+          "Melhorei minha comunicação em equipe para encaixar minhas partes (API, banco e Whisper) no código dos colegas.",
+          "Pensei mais na perspectiva de quem não é da área de TI para deixar a interação simples e direta."
+        ]
+      },
+      github: "https://github.com/LuccasLukaDev/IA-Linguagem_Natural_para_SQL-IHC"
+    },
+    {
+      title: "JanoSys Akaer — Gestão de Normas Técnicas (2º Semestre)",
+      desc: "Desafio: Em projetos de engenharia aeroespacial, controlar versões de normas técnicas e saber quem alterou o quê é crítico — fazer isso de forma espalhada gera retrabalho e risco de usar documento desatualizado. Solução: Desenvolvemos uma aplicação web em parceria com a Akaer para catalogar e buscar normas, registrar histórico de revisões e controlar permissões por perfil (RBAC). Participação: Assumi o papel de Scrum Master da equipe e também atuei como desenvolvedor no Front-End em React e TypeScript, organizando sprints, backlog e entregas ao longo do semestre.",
       stack: ["React", "TypeScript", "Vite", "Bootstrap", "Scrum"],
+      growth: {
+        hardSkills: [
+          "Consolidei minha base de React, TypeScript e Vite criando telas e componentes reutilizáveis.",
+          "Apliquei controle de acesso por perfis (RBAC) direto nas regras de exibição da interface.",
+          "Melhorei meu fluxo de versionamento com Git e organização de tarefas em um projeto com várias pessoas."
+        ],
+        softSkills: [
+          "Foi minha primeira vez atuando como Scrum Master, conduzindo reuniões, destravando bloqueios e acompanhando o ritmo do time.",
+          "Aprendi a negociar prioridades e equilibrar o que o parceiro (Akaer) esperava com o que cabia em cada sprint.",
+          "Desenvolvi mais jogo de cintura para mediar conversas técnicas e manter o grupo alinhado."
+        ]
+      },
       github: "https://github.com/janosystime/Janosys-Project-1-Akaer"
     },
     {
-      title: "Aerocode Industrial Systems v3.0 (AV3)",
-      desc: "Evolução do Aerocode para Full-Stack. Sistema para gestão de frotas e peças com persistência relacional. Apresenta um painel Kanban FIFO com travas lógicas e um módulo científico de medição de performance de concorrência com gráficos.",
+      title: "Aerocode Industrial Systems",
+      desc: "Desafio: Controlar a montagem de aeronaves, peças e etapas produtivas exige regras rígidas de ordem (FIFO), dados persistidos de forma confiável e visibilidade sobre como o sistema se comporta sob carga. Solução: Evoluí o sistema para uma aplicação Full-Stack com um quadro Kanban que aplica travas lógicas nas etapas, persistência em MySQL via Prisma ORM e uma tela com gráficos para medir desempenho sob concorrência. Participação: Desenvolvi o projeto completo sozinho — desde a interface em React e TypeScript até a API em Node.js com Express, modelagem no Prisma ORM e banco MySQL.",
       stack: ["React 19", "TypeScript", "Node.js", "Express", "Prisma ORM", "MySQL"],
+      growth: {
+        hardSkills: [
+          "Foi o projeto em que fechei o ciclo Full-Stack completo por conta própria com React, Node.js, Express, Prisma e MySQL.",
+          "Pratiquei traduzir regras de negócio bem específicas (como travas FIFO) em lógica limpa de código.",
+          "Aprendi a medir e exibir métricas de desempenho com gráficos em vez de apenas supor se algo estava rápido."
+        ],
+        softSkills: [
+          "Enxerguei na prática o valor de evoluir um sistema aos poucos — ele nasceu como CLI e virou uma aplicação web completa.",
+          "Ganhei autonomia para me virar em travamentos de ponta a ponta, do banco até o navegador.",
+          "Melhorei minha gestão de tempo para organizar e entregar todas as camadas do projeto sozinho."
+        ]
+      },
       github: "https://github.com/Spockchaim/AV3",
       demo: "https://av-2-chaim.vercel.app"
     },
     {
-      title: "Aerocode Industrial Systems v2.0 (AV2)",
-      desc: "Dashboard interativo (SPA) para gerenciamento de frotas de manutenção aeroespacial. Contém um Kanban para linha de montagem com travas FIFO lógicas, relatórios e geração de laudos de aeronavegabilidade.",
-      stack: ["React 19", "TypeScript", "Vite", "React Router 7", "LocalStorage"],
-      github: "https://github.com/Spockchaim/AV2",
-      demo: "https://av-2-chaim.vercel.app"
-    },
-    {
-      title: "Aerocode CLI (AV1)",
-      desc: "Sistema robusto em interface CLI para controle de ciclo de manufatura de aeronaves. Implementa autenticação RBAC, controle de estoque de peças importadas/nacionais e persistência em arquivos JSON simulando banco relacional.",
-      stack: ["TypeScript", "Node.js", "POO", "Generics", "JSON"],
-      github: "https://github.com/Spockchaim/AV1"
-    },
-    {
-      title: "JanoSys IBGE (API FATEC - 1º Semestre)",
-      desc: "Plataforma de visualização e análise de dados demográficos e econômicos do IBGE para São José dos Campos (SP). Minha atuação focou no backend com raspagem de dados via Pandas e geração de gráficos estatísticos interativos via Plotly.",
+      title: "JanoSys IBGE — Análise de Dados Demográficos (1º Semestre)",
+      desc: "Desafio: Os dados públicos do IBGE sobre São José dos Campos são riquíssimos, mas difíceis de interpretar diretamente em planilhas brutas. Solução: Criamos uma plataforma web que coleta, trata e transforma esses dados demográficos e econômicos em gráficos interativos fáceis de explorar. Participação: Concentrei minha atuação no Back-End com Python e Flask, fazendo a raspagem e limpeza das bases com Pandas e gerando os gráficos interativos com Plotly.",
       stack: ["Python", "Flask", "Pandas", "Plotly", "Bootstrap"],
+      growth: {
+        hardSkills: [
+          "Dei meus primeiros passos reais com análise de dados usando Python e Pandas para limpar e cruzar bases públicas.",
+          "Aprendi a transformar tabelas grandes em gráficos interativos e fáceis de ler com Plotly.",
+          "Construí minhas primeiras rotas web e integrações de Back-End usando Flask."
+        ],
+        softSkills: [
+          "Foi minha primeira experiência programando em equipe de verdade, aprendendo a dividir tarefas e cumprir prazos juntos.",
+          "Trouxe a visão analítica da minha experiência anterior em negócios para escolher quais dados realmente valia mostrar.",
+          "Quebrei o gelo com Git, trabalho colaborativo e desenvolvimento web em um ritmo bem intenso de aprendizado."
+        ]
+      },
       github: "https://github.com/janosystime/Janosys-Project",
       demo: "https://janosys-project-api1.vercel.app/"
-    },
-    {
-      title: "Clube do Milho",
-      desc: "Landing page responsiva desenvolvida para fins de estudo e consolidação de boas práticas de estruturação HTML5 e estilização avançada com CSS3 e Bootstrap.",
-      stack: ["HTML5", "CSS3", "Bootstrap", "GitHub"],
-      github: "https://github.com/Spockchaim/Clube_do_Milho",
-      demo: "https://clube-do-milho.vercel.app/"
-    },
-    {
-      title: "Bar Buraco-do-Tatu",
-      desc: "Website conceitual para um bar temático contendo cardápio digital dinâmico e interface responsiva otimizada para dispositivos móveis.",
-      stack: ["HTML5", "CSS3", "Bootstrap", "GitHub"],
-      github: "https://github.com/Spockchaim/bar-buraco-do-tatu",
-      demo: "https://bar-buraco-do-tatu.vercel.app"
     }
   ],
   certificates: [
@@ -177,7 +267,7 @@ const PORTFOLIO_DATA = {
       title: "Desenvolvimento para Android",
       date: "Jun 2024",
       inst: "SENAI",
-      desc: "Criação de aplicativos nativas utilizando Kotlin, Android SDK, layouts e consumo de serviços Web."
+      desc: "Criação de aplicativos nativos utilizando Kotlin, Android SDK, layouts e consumo de serviços Web."
     },
     {
       title: "Front-End Senac",
@@ -216,7 +306,7 @@ const PORTFOLIO_DATA = {
     },
     {
       title: "PyDay #1",
-      desc: "Evento local promovido pela comunidade PythonSJC com foco no compartilhamento de experiências in Python, ciência de dados e engenharia de dados na região.",
+      desc: "Evento local promovido pela comunidade PythonSJC com foco no compartilhamento de experiências em Python, ciência de dados e engenharia de dados na região.",
       date: "2025",
       image: "img/pyday1.jpeg"
     },
@@ -263,15 +353,21 @@ function renderProjects() {
   const container = document.getElementById("projects-container");
   if (!container) return;
 
-  container.innerHTML = PORTFOLIO_DATA.projects.map(p => `
-    <article class="project-card">
+  container.innerHTML = PORTFOLIO_DATA.projects.map((p, idx) => `
+    <article class="project-card" data-project-index="${idx}" tabindex="0" role="button" aria-label="Ver detalhes de ${p.title}">
       <div class="project-content">
         <h3 class="project-card-title">${p.title}</h3>
-        <p class="project-desc">${p.desc}</p>
+        <p class="project-desc project-desc-clamp">${p.desc}</p>
+        <span class="project-more-hint">Clique para ver detalhes completos <i class="bi bi-arrow-up-right"></i></span>
         <div class="project-stack">
           ${p.stack.map(tech => `<span class="tech-tag">${tech}</span>`).join('')}
         </div>
         <div class="project-links">
+          ${p.links ? p.links.map(l => `
+            <a href="${l.url}" target="_blank" class="btn btn-secondary btn-sm">
+              <i class="${l.icon || 'bi bi-github'}"></i> ${l.label}
+            </a>
+          `).join('') : ''}
           ${p.github ? `
             <a href="${p.github}" target="_blank" class="btn btn-secondary btn-sm">
               <i class="bi bi-github"></i> Repositório
@@ -286,6 +382,125 @@ function renderProjects() {
       </div>
     </article>
   `).join('');
+
+  container.querySelectorAll(".project-card").forEach(card => {
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("a")) return;
+      openProjectModal(Number(card.dataset.projectIndex));
+    });
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        if (e.target.closest("a")) return;
+        e.preventDefault();
+        openProjectModal(Number(card.dataset.projectIndex));
+      }
+    });
+  });
+}
+
+function formatProjectDescription(desc) {
+  const sections = desc.split(/(?=(?:Desafio|Problema|Solução|Participação):)/g).map(s => s.trim()).filter(Boolean);
+  if (sections.length > 1) {
+    return sections.map(sec => {
+      const match = sec.match(/^(Desafio|Problema|Solução|Participação):\s*(.*)$/s);
+      if (match) {
+        return `
+          <div class="modal-desc-block">
+            <span class="modal-desc-label">${match[1]}</span>
+            <p>${match[2]}</p>
+          </div>
+        `;
+      }
+      return `<p>${sec}</p>`;
+    }).join('');
+  }
+  return `<p>${desc}</p>`;
+}
+
+function openProjectModal(index) {
+  const project = PORTFOLIO_DATA.projects[index];
+  const modal = document.getElementById("project-modal");
+  if (!project || !modal) return;
+
+  document.getElementById("modal-project-title").textContent = project.title;
+
+  const growthHtml = project.growth ? `
+    <div class="modal-growth-section">
+      <span class="modal-desc-label">Evolução no Projeto</span>
+      <div class="modal-growth-grid">
+        <div class="modal-growth-card">
+          <h4 class="modal-growth-heading"><i class="bi bi-cpu-fill"></i> Hard Skills</h4>
+          <ul class="modal-growth-list">
+            ${project.growth.hardSkills.map(item => `<li>${item}</li>`).join('')}
+          </ul>
+        </div>
+        <div class="modal-growth-card">
+          <h4 class="modal-growth-heading"><i class="bi bi-people-fill"></i> Soft Skills</h4>
+          <ul class="modal-growth-list">
+            ${project.growth.softSkills.map(item => `<li>${item}</li>`).join('')}
+          </ul>
+        </div>
+      </div>
+    </div>
+  ` : '';
+
+  document.getElementById("modal-project-body").innerHTML = formatProjectDescription(project.desc) + growthHtml;
+  document.getElementById("modal-project-stack").innerHTML = project.stack
+    .map(tech => `<span class="tech-tag">${tech}</span>`)
+    .join('');
+
+  const linksHtml = [
+    ...(project.links ? project.links.map(l => `
+      <a href="${l.url}" target="_blank" class="btn btn-secondary btn-sm">
+        <i class="${l.icon || 'bi bi-github'}"></i> ${l.label}
+      </a>
+    `) : []),
+    ...(project.github ? [`
+      <a href="${project.github}" target="_blank" class="btn btn-secondary btn-sm">
+        <i class="bi bi-github"></i> Repositório
+      </a>
+    `] : []),
+    ...(project.demo ? [`
+      <a href="${project.demo}" target="_blank" class="btn btn-primary btn-sm">
+        <i class="bi bi-box-arrow-up-right"></i> Ver Demo
+      </a>
+    `] : [])
+  ].join('');
+
+  document.getElementById("modal-project-links").innerHTML = linksHtml;
+
+  modal.hidden = false;
+  requestAnimationFrame(() => modal.classList.add("is-open"));
+  document.body.classList.add("modal-open");
+}
+
+function closeProjectModal() {
+  const modal = document.getElementById("project-modal");
+  if (!modal || modal.hidden) return;
+
+  modal.classList.remove("is-open");
+  document.body.classList.remove("modal-open");
+  setTimeout(() => {
+    if (!modal.classList.contains("is-open")) {
+      modal.hidden = true;
+    }
+  }, 250);
+}
+
+function setupProjectModal() {
+  const modal = document.getElementById("project-modal");
+  const closeBtn = document.getElementById("modal-close");
+  if (!modal) return;
+
+  if (closeBtn) {
+    closeBtn.addEventListener("click", closeProjectModal);
+  }
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeProjectModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeProjectModal();
+  });
 }
 
 function renderCertificates() {
@@ -400,31 +615,6 @@ function setupMobileMenu() {
   });
 }
 
-// Trigger Skill Progress Fill Animation when Habilidades section comes into view
-function setupSkillsAnimation() {
-  const fillElements = document.querySelectorAll(".skill-progress-fill");
-  if (fillElements.length === 0) return;
-
-  const observerOptions = {
-    root: null,
-    threshold: 0.1,
-    rootMargin: "0px 0px -50px 0px"
-  };
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const fill = entry.target;
-        const level = fill.getAttribute("data-level");
-        fill.style.width = level;
-        observer.unobserve(fill); // run only once
-      }
-    });
-  }, observerOptions);
-
-  fillElements.forEach(fill => observer.observe(fill));
-}
-
 // Initialize Page
 function init() {
   setupFooterYear();
@@ -437,7 +627,7 @@ function init() {
   handleHeaderScroll();
   setupNavigationHighlight();
   setupMobileMenu();
-  setupSkillsAnimation();
+  setupProjectModal();
 }
 
 document.addEventListener("DOMContentLoaded", init);

@@ -14,10 +14,10 @@ Diferente de portfólios estáticos tradicionais, esta aplicação foi estrutura
 
 ### ✨ Principais Recursos Visuais & UX
 
-- **Aparência Premium Dark:** Fundo obsidian profundo (`#030712`) com efeitos de profundidade gerados por blobs de gradiente brilhantes e flutuantes.
+- **Aparência Dark Petroleum Blue:** Fundo azul petróleo profundo (`#010a12`) com detalhes em teal (`#00d2c4`) e efeitos de profundidade gerados por blobs de gradiente flutuantes.
 - **Glassmorphism:** Cards e barra de navegação com efeitos de vidro translúcido (`backdrop-filter: blur`).
-- **Animações de Entrada:** Barras de progresso de habilidades que carregam com efeitos suaves apenas quando entram na área de visualização do usuário (`IntersectionObserver`).
-- **Navegação Inteligente:** Cabeçalho flutuante que encolhe no scroll e destaca automaticamente a seção ativa conforme o usuário navega na página.
+- **Conteúdo Dinâmico:** Habilidades, projetos (do 1º ao 3º semestre da FATEC-SJC), certificados e eventos renderizados dinamicamente a partir de `script.js`.
+- **Navegação Inteligente:** Cabeçalho flutuante que encolhe no scroll e destaca automaticamente a seção ativa conforme o usuário navega na página (`IntersectionObserver`).
 - **Responsividade Total:** Adaptado perfeitamente para dispositivos móveis, tablets e telas widescreen, com menu mobile otimizado (hambúrguer).
 - **Sem Dependência de Servidor:** Funciona 100% no navegador (client-side), facilitando o deploy instantâneo em plataformas gratuitas como GitHub Pages, Vercel ou Netlify.
 
