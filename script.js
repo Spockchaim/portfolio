@@ -1,3 +1,49 @@
+// Technology Tooltip Descriptions
+const TECH_DESCRIPTIONS = {
+  "React": "Biblioteca JavaScript para criar interfaces web reativas e componentizadas.",
+  "React 19": "Biblioteca JavaScript para criar interfaces web reativas e componentizadas.",
+  "TypeScript": "Superset do JavaScript com tipagem estática para código mais seguro e organizado.",
+  "Tailwind CSS": "Framework CSS utility-first para estilização rápida e responsiva.",
+  "Zod": "Biblioteca de validação e tipagem de dados/formulários em TypeScript.",
+  "Vite": "Ferramenta de build ultrarrápida para projetos Front-End modernos.",
+  "Bootstrap": "Framework CSS com componentes prontos e sistema de grid responsivo.",
+  "Java": "Linguagem orientada a objetos amplamente usada em sistemas corporativos e APIs robustas.",
+  "Java 21": "Linguagem orientada a objetos amplamente usada em sistemas corporativos e APIs robustas.",
+  "Spring Boot": "Framework Java que acelera a criação de APIs REST e microsserviços.",
+  "Spring Security": "Módulo do Spring para autenticação, autorização e proteção de APIs.",
+  "Spring Data JPA": "Camada de acesso a dados que simplifica consultas e mapeamento ORM em Java.",
+  "JWT": "Padrão de tokens assinados para autenticação stateless entre cliente e servidor.",
+  "HATEOAS": "Padrão REST (nível 3) que inclui links de navegação nas respostas da API.",
+  "Swagger": "Ferramenta OpenAPI para documentar e testar endpoints REST de forma interativa.",
+  "Node.js": "Ambiente de execução JavaScript no servidor, ideal para APIs e serviços assíncronos.",
+  "Express": "Framework minimalista de Node.js para roteamento e construção de APIs REST.",
+  "Prisma ORM": "ORM moderno para TypeScript/Node.js com tipagem automática e migrations.",
+  "Python": "Linguagem versátil muito usada em Back-End, automação, ciência de dados e IA.",
+  "FastAPI": "Framework Python moderno e assíncrono para APIs REST de alta performance.",
+  "Uvicorn": "Servidor ASGI leve e rápido usado para rodar aplicações Python como FastAPI.",
+  "Flask": "Microframework Python leve e flexível para aplicações web e APIs.",
+  "Pandas": "Biblioteca Python para manipulação, limpeza e análise de dados em tabelas.",
+  "Plotly": "Biblioteca para criação de gráficos interativos e dashboards analíticos.",
+  "DSPy": "Framework Python para estruturar e otimizar prompts e pipelines com LLMs.",
+  "Gemma": "Família de modelos de linguagem (LLMs) abertos do Google executáveis localmente.",
+  "Whisper": "Modelo de IA da OpenAI para transcrição automática de áudio em texto.",
+  "Telegram Bot": "Interface conversacional integrada à API do Telegram para interação com usuários.",
+  "RabbitMQ": "Broker de mensageria para comunicação assíncrona entre serviços via filas e eventos.",
+  "Docker": "Plataforma de containers para empacotar e rodar aplicações de forma isolada e portável.",
+  "PostgreSQL": "Banco de dados relacional open-source robusto e altamente escalável.",
+  "MySQL": "Sistema gerenciador de banco de dados relacional amplamente utilizado na web.",
+  "SQLite": "Banco de dados relacional leve e embutido em arquivo único, sem servidor dedicado.",
+  "H2": "Banco de dados relacional em memória em Java, ideal para desenvolvimento e testes.",
+  "Scrum": "Framework ágil para gestão de projetos com sprints, backlog e entregas incrementais."
+};
+
+function renderTechTag(tech) {
+  const tip = TECH_DESCRIPTIONS[tech];
+  return tip
+    ? `<span class="tech-tag" data-tooltip="${tip.replace(/"/g, '&quot;')}">${tech}</span>`
+    : `<span class="tech-tag">${tech}</span>`;
+}
+
 // Portfolio Data Object
 const PORTFOLIO_DATA = {
   profile: {
@@ -13,10 +59,10 @@ const PORTFOLIO_DATA = {
       icon: "bi bi-database",
       items: [
         { 
-          name: "Java & Spring Boot (Security / JWT)", 
+          name: "Java & Spring Boot (Security / JWT / JPA)", 
           level: "Intermediário", 
           icon: "devicon-spring-plain",
-          desc: "Desenvolvimento de APIs REST e microsserviços com Spring Boot, Spring Security, autenticação JWT, HATEOAS e Swagger (API JanoSys Log e AutoBots)."
+          desc: "Desenvolvimento de APIs REST e microsserviços com Java (17/21), Spring Boot, Spring Data JPA, Spring Security, JWT, HATEOAS, Swagger/OpenAPI e Maven."
         },
         { 
           name: "Python (FastAPI / Flask / IA & Dados)", 
@@ -49,10 +95,10 @@ const PORTFOLIO_DATA = {
       icon: "bi bi-layout-sidebar",
       items: [
         { 
-          name: "React & Vite", 
+          name: "React, Vite & Zod", 
           level: "Intermediário", 
           icon: "devicon-react-original",
-          desc: "Desenvolvimento de interfaces dinâmicas (SPAs) e dashboards responsivos aplicados na API JanoSys Log (3º Sem), JanoSys Akaer (2º Sem) e Aerocode."
+          desc: "Desenvolvimento de interfaces dinâmicas (SPAs), dashboards responsivos e validação de formulários/schemas com Zod (JanoSys Log, JanoSys Akaer e Aerocode)."
         },
         { 
           name: "TypeScript", 
@@ -73,10 +119,10 @@ const PORTFOLIO_DATA = {
           desc: "Estruturação semântica de páginas e estilização responsiva flexível utilizando CSS Flexbox e Grid."
         },
         { 
-          name: "Bootstrap (Layouts)", 
+          name: "Tailwind CSS & Bootstrap", 
           level: "Prático", 
-          icon: "devicon-bootstrap-plain",
-          desc: "Uso do framework para estilização ágil e adaptação rápida de layouts responsivos em múltiplos projetos de estudo."
+          icon: "devicon-tailwindcss-original",
+          desc: "Estilização ágil e responsiva com Tailwind CSS v4 (usado no JanoSys Log) e Bootstrap em múltiplos projetos."
         }
       ]
     },
@@ -103,10 +149,10 @@ const PORTFOLIO_DATA = {
           desc: "Experiência como Scrum Master (API Akaer) e Dev Team (API JanoSys Log), atuando com sprints, backlog, DoR/DoD e entregas incrementais." 
         },
         { 
-          name: "Git & GitHub", 
+          name: "Git, GitHub & Qualidade de Código", 
           level: "Prático", 
           icon: "devicon-git-plain",
-          desc: "Uso contínuo para controle de versão, fluxo de branches, pull requests e colaboração em equipe." 
+          desc: "Controle de versão, fluxo de branches, pull requests e padronização com ESLint, Husky e Commitlint." 
         },
         { 
           name: "Deploy & Hospedagem", 
@@ -121,7 +167,7 @@ const PORTFOLIO_DATA = {
     {
       title: "JanoSys Log — Gestão e Gamificação de Motoristas (3º Semestre)",
       desc: "Desafio: No dia a dia de uma transportadora, era comum mais de um operador entrar em contato com o mesmo motorista ao mesmo tempo, além de faltar uma visão clara de quem estava disponível e de quais fretes realmente davam retorno. Solução: Criamos uma plataforma web para gerenciar a disponibilidade dos motoristas em tempo real, acompanhar quem está em rota, ranquear a rentabilidade mensal e engajar os motoristas com um painel de gamificação. Participação: Trabalhei tanto no Back-End (Java/Spring Boot) quanto no Front-End (React/TypeScript). No Back-End, criei o bloqueio de contato em memória com TTL, os endpoints e cálculos de rentabilidade (média, ranking e motoristas negativos), a importação de CSVs otimizada com cache e batch insert, o suporte a dois contatos por motorista e ajustes no Docker. No Front-End, construí os painéis de motoristas em rota e indesejados, o card e o modal de ranking com gráficos, a tela de rentabilidade negativa, a edição rápida de contatos, a integração do bloqueio em tempo real e acertos de responsividade.",
-      stack: ["React", "TypeScript", "Java", "Spring Boot", "MySQL", "Docker"],
+      stack: ["React", "TypeScript", "Tailwind CSS", "Zod", "Java 21", "Spring Boot", "RabbitMQ", "MySQL", "Docker", "Swagger"],
       growth: {
         hardSkills: [
           "Consegui resolver um problema real de concorrência criando um lock em memória com TTL no Spring Boot.",
@@ -131,7 +177,8 @@ const PORTFOLIO_DATA = {
         softSkills: [
           "Entendi melhor como traduzir a dor de um cliente real de logística em telas e regras que façam sentido no dia a dia.",
           "Fiquei mais à vontade no trabalho em equipe com Git, lidando com PRs, merges e ajustes de código em conjunto.",
-          "Passei a cuidar mais dos detalhes de usabilidade e responsividade sem perder o ritmo das sprints."
+          "Passei a cuidar mais dos detalhes de usabilidade e responsividade sem perder o ritmo das sprints.",
+          "Lidar com atrasos e diferenças de comprometimento no time me incomodou bastante e mostrou, na prática, um ponto importante a evoluir: ganhar mais repertório para conversas difíceis e alinhamento de expectativas."
         ]
       },
       links: [
@@ -160,7 +207,7 @@ const PORTFOLIO_DATA = {
     {
       title: "AutoBots — Microsserviço com Spring Security & JWT",
       desc: "Desafio: Uma API de gestão automotiva lida com dados sensíveis de empresas, usuários, veículos e serviços, então não basta fazer o CRUD funcionar — cada perfil precisa acessar apenas o que tem permissão. Solução: Construí o microsserviço em Java com Spring Boot adicionando autenticação via Spring Security e JWT, links navegáveis nas respostas (HATEOAS), documentação interativa no Swagger e testes automatizados. Participação: Implementei toda a parte de segurança com Spring Security, tokens JWT e regras de permissão por perfil, corrigi relacionamentos de banco no JPA (ManyToMany/ManyToOne), padronizei os retornos com HATEOAS, configurei o Swagger e montei uma rotina de testes que validou 90 cenários ponta a ponta.",
-      stack: ["Java", "Spring Boot", "Spring Security", "JWT", "HATEOAS", "Swagger"],
+      stack: ["Java", "Spring Boot", "Spring Security", "Spring Data JPA", "JWT", "HATEOAS", "Swagger", "H2"],
       growth: {
         hardSkills: [
           "Deixei de apenas consumir APIs para realmente protegê-las com Spring Security, filtros e tokens JWT.",
@@ -178,7 +225,7 @@ const PORTFOLIO_DATA = {
     {
       title: "IA: Linguagem Natural para SQL",
       desc: "Desafio: Quem não domina SQL normalmente depende de alguém técnico até para fazer consultas simples no banco de dados. Solução: Criamos uma aplicação que entende perguntas comuns em português — enviadas por texto em uma API FastAPI ou por áudio em um bot do Telegram com Whisper — e gera consultas SQL validadas no SQLite usando DSPy e o modelo local Gemma. Participação: Fiquei responsável por organizar e modularizar o código separando o banco de dados do bot, montar e padronizar as tabelas da loja no SQLite, configurar as respostas de áudio com Whisper e estruturar a API REST em FastAPI com Uvicorn.",
-      stack: ["Python", "FastAPI", "DSPy", "Gemma", "Whisper", "SQLite", "Telegram Bot"],
+      stack: ["Python", "FastAPI", "Uvicorn", "DSPy", "Gemma", "Whisper", "SQLite", "Telegram Bot"],
       growth: {
         hardSkills: [
           "Tive meu primeiro contato prático construindo APIs com FastAPI e Uvicorn em Python.",
@@ -360,7 +407,7 @@ function renderProjects() {
         <p class="project-desc project-desc-clamp">${p.desc}</p>
         <span class="project-more-hint">Clique para ver detalhes completos <i class="bi bi-arrow-up-right"></i></span>
         <div class="project-stack">
-          ${p.stack.map(tech => `<span class="tech-tag">${tech}</span>`).join('')}
+          ${p.stack.map(renderTechTag).join('')}
         </div>
         <div class="project-links">
           ${p.links ? p.links.map(l => `
@@ -446,7 +493,7 @@ function openProjectModal(index) {
 
   document.getElementById("modal-project-body").innerHTML = formatProjectDescription(project.desc) + growthHtml;
   document.getElementById("modal-project-stack").innerHTML = project.stack
-    .map(tech => `<span class="tech-tag">${tech}</span>`)
+    .map(renderTechTag)
     .join('');
 
   const linksHtml = [
@@ -615,6 +662,65 @@ function setupMobileMenu() {
   });
 }
 
+function setupTechTooltips() {
+  let tooltip = document.getElementById("tech-tooltip");
+  if (!tooltip) {
+    tooltip = document.createElement("div");
+    tooltip.id = "tech-tooltip";
+    tooltip.className = "tech-tooltip";
+    tooltip.setAttribute("role", "tooltip");
+    document.body.appendChild(tooltip);
+  }
+
+  let activeTarget = null;
+
+  const positionTooltip = (target) => {
+    const rect = target.getBoundingClientRect();
+    const tipRect = tooltip.getBoundingClientRect();
+    const gap = 10;
+
+    let top = rect.top - tipRect.height - gap;
+    if (top < 12) {
+      top = rect.bottom + gap;
+    }
+
+    let left = rect.left + rect.width / 2 - tipRect.width / 2;
+    const maxLeft = window.innerWidth - tipRect.width - 12;
+    left = Math.max(12, Math.min(left, maxLeft));
+
+    tooltip.style.top = `${top}px`;
+    tooltip.style.left = `${left}px`;
+  };
+
+  const show = (target) => {
+    const text = target.getAttribute("data-tooltip");
+    if (!text) return;
+    activeTarget = target;
+    tooltip.textContent = text;
+    tooltip.classList.add("is-visible");
+    positionTooltip(target);
+  };
+
+  const hide = () => {
+    activeTarget = null;
+    tooltip.classList.remove("is-visible");
+  };
+
+  document.addEventListener("mouseover", (e) => {
+    const target = e.target.closest("[data-tooltip]");
+    if (target) show(target);
+  });
+
+  document.addEventListener("mouseout", (e) => {
+    const target = e.target.closest("[data-tooltip]");
+    if (target && target === activeTarget && !target.contains(e.relatedTarget)) {
+      hide();
+    }
+  });
+
+  window.addEventListener("scroll", hide, true);
+}
+
 // Initialize Page
 function init() {
   setupFooterYear();
@@ -628,6 +734,7 @@ function init() {
   setupNavigationHighlight();
   setupMobileMenu();
   setupProjectModal();
+  setupTechTooltips();
 }
 
 document.addEventListener("DOMContentLoaded", init);

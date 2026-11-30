@@ -1589,3 +1589,42 @@ body.modal-open {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ==========================================================================
+   FLOATING TECHNOLOGY TOOLTIP
+   ========================================================================== */
+.tech-tag[data-tooltip] {
+  cursor: help;
+  transition: var(--transition-fast);
+}
+
+.tech-tag[data-tooltip]:hover {
+  border-color: var(--color-primary);
+  color: var(--text-primary);
+  background: rgba(var(--color-primary-rgb), 0.16);
+}
+
+.tech-tooltip {
+  position: fixed;
+  z-index: 3000;
+  max-width: 260px;
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  background: rgba(3, 21, 37, 0.96);
+  border: 1px solid var(--border-glow);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65), 0 0 18px rgba(var(--color-primary-rgb), 0.15);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+.tech-tooltip.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
