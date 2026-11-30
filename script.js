@@ -611,11 +611,12 @@ function renderEvents() {
   const container = document.getElementById("events-container");
   if (!container) return;
 
-  container.innerHTML = PORTFOLIO_DATA.events.map(e => `
-    <article class="event-card">
+  container.innerHTML = PORTFOLIO_DATA.events.map((e, idx) => `
+    <article class="event-card" data-event-index="${idx}" tabindex="0" role="button" aria-label="Ampliar foto de ${e.title}">
       <div class="event-img-wrapper">
         <img src="${e.image}" alt="${e.title}" class="event-img" loading="lazy">
         <span class="event-date-badge">${e.date}</span>
+        <span class="event-zoom-hint" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
       </div>
       <div class="event-body">
         <h3 class="event-title">${e.title}</h3>
@@ -623,6 +624,83 @@ function renderEvents() {
       </div>
     </article>
   `).join('');
+
+  container.querySelectorAll(".event-card").forEach(card => {
+    card.addEventListener("click", () => {
+      openEventLightbox(Number(card.dataset.eventIndex));
+    });
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openEventLightbox(Number(card.dataset.eventIndex));
+      }
+    });
+  });
+}
+
+let currentEventIndex = 0;
+
+function updateEventLightboxContent(index) {
+  const events = PORTFOLIO_DATA.events;
+  if (!events.length) return;
+  currentEventIndex = (index + events.length) % events.length;
+  const ev = events[currentEventIndex];
+
+  const img = document.getElementById("lightbox-img");
+  img.src = ev.image;
+  img.alt = ev.title;
+  document.getElementById("lightbox-title").textContent = ev.title;
+  document.getElementById("lightbox-date").textContent = ev.date;
+  document.getElementById("lightbox-desc").textContent = ev.desc;
+}
+
+function openEventLightbox(index) {
+  const lightbox = document.getElementById("event-lightbox");
+  if (!lightbox) return;
+
+  updateEventLightboxContent(index);
+  lightbox.hidden = false;
+  requestAnimationFrame(() => lightbox.classList.add("is-open"));
+  document.body.classList.add("modal-open");
+}
+
+function closeEventLightbox() {
+  const lightbox = document.getElementById("event-lightbox");
+  if (!lightbox || lightbox.hidden) return;
+
+  lightbox.classList.remove("is-open");
+  document.body.classList.remove("modal-open");
+  setTimeout(() => {
+    if (!lightbox.classList.contains("is-open")) {
+      lightbox.hidden = true;
+    }
+  }, 220);
+}
+
+function setupEventLightbox() {
+  const lightbox = document.getElementById("event-lightbox");
+  if (!lightbox) return;
+
+  document.getElementById("lightbox-close")?.addEventListener("click", closeEventLightbox);
+  document.getElementById("lightbox-prev")?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    updateEventLightboxContent(currentEventIndex - 1);
+  });
+  document.getElementById("lightbox-next")?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    updateEventLightboxContent(currentEventIndex + 1);
+  });
+
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeEventLightbox();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (lightbox.hidden) return;
+    if (e.key === "Escape") closeEventLightbox();
+    if (e.key === "ArrowLeft") updateEventLightboxContent(currentEventIndex - 1);
+    if (e.key === "ArrowRight") updateEventLightboxContent(currentEventIndex + 1);
+  });
 }
 
 // Setup Current Year in Footer
@@ -792,6 +870,7 @@ function init() {
   setupMobileMenu();
   setupProjectFilters();
   setupProjectModal();
+  setupEventLightbox();
   setupTechTooltips();
   setupScrollReveal();
 }

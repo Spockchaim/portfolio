@@ -102,12 +102,32 @@
         <div class="hero-image-content">
           <div class="profile-card-wrapper">
             <div class="profile-card">
-              <img src="docs/imagens/perfil/pedro-chaim.jpeg" alt="Foto de perfil do Pedro Chaim" class="profile-img">
+              <div class="profile-img-wrapper">
+                <img src="docs/imagens/perfil/pedro-chaim.jpeg" alt="Pedro Chaim no palco do GDG São José dos Campos 2025" class="profile-img">
+                <span class="profile-photo-caption"><i class="bi bi-camera-fill"></i> GDG São José dos Campos · 2025</span>
+              </div>
               <div class="profile-card-badge">
-                <i class="bi bi-rocket-takeoff-fill"></i>
-                <div>
-                  <span class="badge-title">DSM FATEC</span>
-                  <span class="badge-sub">2025 - 2028</span>
+                <div class="profile-badge-header">
+                  <div class="profile-badge-icon">
+                    <i class="bi bi-code-slash"></i>
+                  </div>
+                  <div>
+                    <span class="badge-title">Pedro Chaim</span>
+                    <span class="badge-sub">DSM · FATEC São José dos Campos (2025 – 2028)</span>
+                  </div>
+                </div>
+                <div class="profile-card-stack">
+                  <span class="profile-stack-chip" data-tooltip="APIs REST, Spring Boot, Spring Security, JWT e JPA em Java.">Java &amp; Spring</span>
+                  <span class="profile-stack-chip" data-tooltip="Interfaces reativas e dashboards modernos com React, TypeScript e Tailwind CSS.">React &amp; TS</span>
+                  <span class="profile-stack-chip" data-tooltip="FastAPI, Flask, Pandas, Plotly e aplicações de IA com DSPy, Gemma e Whisper.">Python &amp; IA</span>
+                  <span class="profile-stack-chip" data-tooltip="Containerização e orquestração multi-container com Docker e Docker Compose.">Docker</span>
+                </div>
+                <div class="profile-badge-footer">
+                  <span class="profile-location"><i class="bi bi-geo-alt-fill"></i> São José dos Campos, SP</span>
+                  <div class="profile-quick-links">
+                    <a href="https://github.com/Spockchaim" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                    <a href="https://www.linkedin.com/in/pedrochaim/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -377,6 +397,29 @@
       <div class="modal-stack" id="modal-project-stack"></div>
       <div class="modal-links" id="modal-project-links"></div>
     </div>
+  </div>
+
+  <!-- Event Photo Fullscreen Lightbox -->
+  <div class="lightbox-overlay" id="event-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Fechar foto em tela cheia">
+      <i class="bi bi-x-lg"></i>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Evento anterior">
+      <i class="bi bi-chevron-left"></i>
+    </button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+      <figcaption class="lightbox-caption">
+        <div class="lightbox-caption-header">
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+          <span class="lightbox-date" id="lightbox-date"></span>
+        </div>
+        <p class="lightbox-desc" id="lightbox-desc"></p>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Próximo evento">
+      <i class="bi bi-chevron-right"></i>
+    </button>
   </div>
 
   <!-- Scripts -->
