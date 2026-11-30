@@ -2,7 +2,7 @@
 
 Este repositório contém o portfólio acadêmico e profissional de **Pedro Chaim**, desenvolvido como uma Landing Page Single Page Application (SPA) moderna, de alta performance e totalmente responsiva.
 
-👉 **Veja online:** [spockchaim.github.io/portfolio_2sem](https://spockchaim.github.io/portfolio_2sem/)
+👉 **Veja online:** [spockchaim.github.io/portfolio](https://spockchaim.github.io/portfolio/)
 
 ---
 
@@ -57,8 +57,8 @@ Como o projeto é um SPA client-side sem necessidade de backend, executá-lo é 
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/Spockchaim/portfolio_2sem.git
-   cd portfolio_2sem
+   git clone https://github.com/Spockchaim/portfolio.git
+   cd portfolio
    ```
 
 2. **Abra no Navegador:**
