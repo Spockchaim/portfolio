@@ -51,7 +51,7 @@ const PORTFOLIO_DATA = {
     role: "Engenheiro de Software em Formação",
     subrole: "DSM @ FATEC São José dos Campos",
     bio: "Desde pequeno sou apaixonado por tecnologias e atualmente sou estudante de Desenvolvimento de Software Multiplataforma em busca de oportunidades na área de desenvolvimento de software ou análise de dados. Minha trajetória une a experiência analítica das áreas comercial e administrativa com o entusiasmo pela inovação tecnológica.",
-    cvUrl: "https://portfolio-lovat-beta-35.vercel.app/img/cv/cv.pdf"
+    cvUrl: "docs/curriculo/pedro-chaim-cv.pdf"
   },
   skills: [
     {
@@ -62,13 +62,13 @@ const PORTFOLIO_DATA = {
           name: "Java & Spring Boot (Security / JWT / JPA)", 
           level: "Intermediário", 
           icon: "devicon-spring-plain",
-          desc: "Desenvolvimento de APIs REST e microsserviços com Java (17/21), Spring Boot, Spring Data JPA, Spring Security, JWT, HATEOAS, Swagger/OpenAPI e Maven."
+          desc: "Criação de APIs REST e microsserviços com Java (17/21), Spring Boot, Spring Data JPA, Spring Security, autenticação JWT, HATEOAS, Swagger/OpenAPI e Maven."
         },
         { 
           name: "Python (FastAPI / Flask / IA & Dados)", 
           level: "Intermediário", 
           icon: "devicon-python-plain",
-          desc: "APIs REST com FastAPI e Flask, análise de dados (Pandas/Plotly) e aplicações de IA com DSPy, Gemma e Whisper para conversão de Linguagem Natural em SQL."
+          desc: "APIs REST com FastAPI/Uvicorn e Flask, análise de dados com Pandas/Plotly e integração de IA (DSPy, Gemma local e Whisper) para consultas em linguagem natural."
         },
         { 
           name: "Node.js (Express & TypeScript)", 
@@ -77,10 +77,10 @@ const PORTFOLIO_DATA = {
           desc: "Construção de APIs e microsserviços assíncronos em TypeScript, integrando mensageria e persistência relacional."
         },
         { 
-          name: "SQL (PostgreSQL, MySQL, SQLite) & Prisma", 
+          name: "SQL (PostgreSQL, MySQL, SQLite, H2) & Prisma", 
           level: "Intermediário", 
           icon: "devicon-postgresql-plain",
-          desc: "Modelagem relacional, consultas SQL e padrão Database-per-Service com PostgreSQL 15, MySQL, SQLite e Prisma ORM."
+          desc: "Modelagem relacional, consultas SQL, otimização de cargas com batch insert, bancos isolados por serviço (Database-per-Service) e uso de Prisma ORM."
         },
         { 
           name: "Kotlin (Android)", 
@@ -140,19 +140,19 @@ const PORTFOLIO_DATA = {
           name: "Microsserviços & RabbitMQ", 
           level: "Intermediário", 
           icon: "bi bi-diagram-3-fill",
-          desc: "Arquitetura distribuída com comunicação assíncrona via filas duráveis (RabbitMQ/amqplib), padrão Observer e isolamento Database-per-Service." 
+          desc: "Arquitetura distribuída com comunicação assíncrona via filas duráveis e RPC no RabbitMQ (usado em projetos Java e Node.js), padrão Observer e isolamento de bancos." 
         },
         { 
           name: "Metodologia Scrum", 
-          level: "Scrum Master Acadêmico", 
+          level: "Scrum Master & Dev", 
           icon: "bi bi-people-fill",
-          desc: "Experiência como Scrum Master (API Akaer) e Dev Team (API JanoSys Log), atuando com sprints, backlog, DoR/DoD e entregas incrementais." 
+          desc: "Atuação como Scrum Master no JanoSys Akaer e como desenvolvedor no JanoSys Log, conduzindo sprints, backlog, DoR/DoD e entregas incrementais." 
         },
         { 
-          name: "Git, GitHub & Qualidade de Código", 
+          name: "Git, Testes & Qualidade de Código", 
           level: "Prático", 
           icon: "devicon-git-plain",
-          desc: "Controle de versão, fluxo de branches, pull requests e padronização com ESLint, Husky e Commitlint." 
+          desc: "Controle de versão com Git/GitHub (branches e PRs), padronização com ESLint, Husky e Commitlint, além de rotinas de testes automatizados e E2E." 
         },
         { 
           name: "Deploy & Hospedagem", 
@@ -166,6 +166,8 @@ const PORTFOLIO_DATA = {
   projects: [
     {
       title: "JanoSys Log — Gestão e Gamificação de Motoristas (3º Semestre)",
+      category: "Full-Stack",
+      featured: true,
       desc: "Desafio: No dia a dia de uma transportadora, era comum mais de um operador entrar em contato com o mesmo motorista ao mesmo tempo, além de faltar uma visão clara de quem estava disponível e de quais fretes realmente davam retorno. Solução: Criamos uma plataforma web para gerenciar a disponibilidade dos motoristas em tempo real, acompanhar quem está em rota, ranquear a rentabilidade mensal e engajar os motoristas com um painel de gamificação. Participação: Trabalhei tanto no Back-End (Java/Spring Boot) quanto no Front-End (React/TypeScript). No Back-End, criei o bloqueio de contato em memória com TTL, os endpoints e cálculos de rentabilidade (média, ranking e motoristas negativos), a importação de CSVs otimizada com cache e batch insert, o suporte a dois contatos por motorista e ajustes no Docker. No Front-End, construí os painéis de motoristas em rota e indesejados, o card e o modal de ranking com gráficos, a tela de rentabilidade negativa, a edição rápida de contatos, a integração do bloqueio em tempo real e acertos de responsividade.",
       stack: ["React", "TypeScript", "Tailwind CSS", "Zod", "Java 21", "Spring Boot", "RabbitMQ", "MySQL", "Docker", "Swagger"],
       growth: {
@@ -188,6 +190,7 @@ const PORTFOLIO_DATA = {
     },
     {
       title: "CineBridge — Arquitetura de Microsserviços Containerizados",
+      category: "Back-End",
       desc: "Desafio: Quando uma aplicação cresce demais em um único bloco, qualquer mudança afeta o sistema todo e fica difícil escalar partes independentes — como profissionais, projetos, recomendações e notificações. Solução: Estruturei o sistema em 4 microsserviços independentes rodando em 9 containers no Docker Compose, trocando mensagens de forma assíncrona pelo RabbitMQ e com um banco PostgreSQL dedicado para cada serviço. Participação: Fiz o projeto inteiro do zero: os serviços de Profissionais, Projetos, Notificações (com padrão Observer) e a API de Recomendação (usando padrões GoF), a comunicação via eventos e RPC no RabbitMQ, a orquestração com redes, volumes e healthchecks no Docker Compose e os testes ponta a ponta.",
       stack: ["TypeScript", "Node.js", "Docker", "RabbitMQ", "PostgreSQL"],
       growth: {
@@ -206,6 +209,7 @@ const PORTFOLIO_DATA = {
     },
     {
       title: "AutoBots — Microsserviço com Spring Security & JWT",
+      category: "Back-End",
       desc: "Desafio: Uma API de gestão automotiva lida com dados sensíveis de empresas, usuários, veículos e serviços, então não basta fazer o CRUD funcionar — cada perfil precisa acessar apenas o que tem permissão. Solução: Construí o microsserviço em Java com Spring Boot adicionando autenticação via Spring Security e JWT, links navegáveis nas respostas (HATEOAS), documentação interativa no Swagger e testes automatizados. Participação: Implementei toda a parte de segurança com Spring Security, tokens JWT e regras de permissão por perfil, corrigi relacionamentos de banco no JPA (ManyToMany/ManyToOne), padronizei os retornos com HATEOAS, configurei o Swagger e montei uma rotina de testes que validou 90 cenários ponta a ponta.",
       stack: ["Java", "Spring Boot", "Spring Security", "Spring Data JPA", "JWT", "HATEOAS", "Swagger", "H2"],
       growth: {
@@ -224,6 +228,7 @@ const PORTFOLIO_DATA = {
     },
     {
       title: "IA: Linguagem Natural para SQL",
+      category: "IA & Dados",
       desc: "Desafio: Quem não domina SQL normalmente depende de alguém técnico até para fazer consultas simples no banco de dados. Solução: Criamos uma aplicação que entende perguntas comuns em português — enviadas por texto em uma API FastAPI ou por áudio em um bot do Telegram com Whisper — e gera consultas SQL validadas no SQLite usando DSPy e o modelo local Gemma. Participação: Fiquei responsável por organizar e modularizar o código separando o banco de dados do bot, montar e padronizar as tabelas da loja no SQLite, configurar as respostas de áudio com Whisper e estruturar a API REST em FastAPI com Uvicorn.",
       stack: ["Python", "FastAPI", "Uvicorn", "DSPy", "Gemma", "Whisper", "SQLite", "Telegram Bot"],
       growth: {
@@ -242,6 +247,7 @@ const PORTFOLIO_DATA = {
     },
     {
       title: "JanoSys Akaer — Gestão de Normas Técnicas (2º Semestre)",
+      category: "Full-Stack",
       desc: "Desafio: Em projetos de engenharia aeroespacial, controlar versões de normas técnicas e saber quem alterou o quê é crítico — fazer isso de forma espalhada gera retrabalho e risco de usar documento desatualizado. Solução: Desenvolvemos uma aplicação web em parceria com a Akaer para catalogar e buscar normas, registrar histórico de revisões e controlar permissões por perfil (RBAC). Participação: Assumi o papel de Scrum Master da equipe e também atuei como desenvolvedor no Front-End em React e TypeScript, organizando sprints, backlog e entregas ao longo do semestre.",
       stack: ["React", "TypeScript", "Vite", "Bootstrap", "Scrum"],
       growth: {
@@ -260,6 +266,7 @@ const PORTFOLIO_DATA = {
     },
     {
       title: "Aerocode Industrial Systems",
+      category: "Full-Stack",
       desc: "Desafio: Controlar a montagem de aeronaves, peças e etapas produtivas exige regras rígidas de ordem (FIFO), dados persistidos de forma confiável e visibilidade sobre como o sistema se comporta sob carga. Solução: Evoluí o sistema para uma aplicação Full-Stack com um quadro Kanban que aplica travas lógicas nas etapas, persistência em MySQL via Prisma ORM e uma tela com gráficos para medir desempenho sob concorrência. Participação: Desenvolvi o projeto completo sozinho — desde a interface em React e TypeScript até a API em Node.js com Express, modelagem no Prisma ORM e banco MySQL.",
       stack: ["React 19", "TypeScript", "Node.js", "Express", "Prisma ORM", "MySQL"],
       growth: {
@@ -279,6 +286,7 @@ const PORTFOLIO_DATA = {
     },
     {
       title: "JanoSys IBGE — Análise de Dados Demográficos (1º Semestre)",
+      category: "IA & Dados",
       desc: "Desafio: Os dados públicos do IBGE sobre São José dos Campos são riquíssimos, mas difíceis de interpretar diretamente em planilhas brutas. Solução: Criamos uma plataforma web que coleta, trata e transforma esses dados demográficos e econômicos em gráficos interativos fáceis de explorar. Participação: Concentrei minha atuação no Back-End com Python e Flask, fazendo a raspagem e limpeza das bases com Pandas e gerando os gráficos interativos com Plotly.",
       stack: ["Python", "Flask", "Pandas", "Plotly", "Bootstrap"],
       growth: {
@@ -320,22 +328,21 @@ const PORTFOLIO_DATA = {
       title: "Front-End Senac",
       date: "Fev 2024",
       inst: "SENAC",
-      desc: "Fundamentos de HTML5, CSS3, controle de versão Git/GitHub e automação web.",
-      link: "https://portfolio-lovat-beta-35.vercel.app/img/cv/cv.pdf"
+      desc: "Fundamentos de HTML5, CSS3, controle de versão Git/GitHub e automação web."
     },
     {
       title: "Scrum - FGV",
       date: "Ago 2025",
       inst: "Fundação Getulio Vargas",
       desc: "Metodologias ágeis e gerenciamento de projetos através do framework Scrum.",
-      link: "https://portfolio-lovat-beta-35.vercel.app/img/certificados/scrum_fgv.pdf"
+      link: "docs/certificados/scrum-fgv.pdf"
     },
     {
       title: "Escola de Inovadores - CTPS",
       date: "Out 2025",
       inst: "Centro Paula Souza",
       desc: "Capacitação em empreendedorismo, inovação e estruturação de novos modelos de negócios.",
-      link: "https://portfolio-lovat-beta-35.vercel.app/img/certificados/inovadores_cps.pdf"
+      link: "docs/certificados/escola-de-inovadores-cps.pdf"
     }
   ],
   events: [
@@ -343,25 +350,25 @@ const PORTFOLIO_DATA = {
       title: "Python Brasil 2025",
       desc: "O maior evento de Python na América Latina. Oportunidade única de networking com a comunidade global, palestras avançadas sobre IA, dados e arquitetura de backend.",
       date: "2025",
-      image: "img/pybrasil2025.jpg"
+      image: "docs/imagens/eventos/python-brasil-2025.jpg"
     },
     {
       title: "Maratona FATEC",
       desc: "Competição de programação focada no desenvolvimento de algoritmos avançados e estruturas de dados sob limite de tempo rigoroso.",
       date: "2025",
-      image: "img/maratonaSJC.jpeg"
+      image: "docs/imagens/eventos/maratona-fatec-sjc.jpeg"
     },
     {
       title: "PyDay #1",
       desc: "Evento local promovido pela comunidade PythonSJC com foco no compartilhamento de experiências em Python, ciência de dados e engenharia de dados na região.",
       date: "2025",
-      image: "img/pyday1.jpeg"
+      image: "docs/imagens/eventos/pyday-sjc-01.jpeg"
     },
     {
       title: "PyDay #2",
       desc: "Segunda edição do PyDay SJC, expandindo horizontes com minicursos de web scraping, automação e desenvolvimento de APIs em ecossistema Python.",
       date: "2025",
-      image: "img/pyday2.jpeg"
+      image: "docs/imagens/eventos/pyday-sjc-02.jpeg"
     }
   ]
 };
@@ -396,39 +403,50 @@ function renderSkills() {
   `).join('');
 }
 
-function renderProjects() {
+function renderProjects(activeFilter = "all") {
   const container = document.getElementById("projects-container");
   if (!container) return;
 
-  container.innerHTML = PORTFOLIO_DATA.projects.map((p, idx) => `
-    <article class="project-card" data-project-index="${idx}" tabindex="0" role="button" aria-label="Ver detalhes de ${p.title}">
-      <div class="project-content">
-        <h3 class="project-card-title">${p.title}</h3>
-        <p class="project-desc project-desc-clamp">${p.desc}</p>
-        <span class="project-more-hint">Clique para ver detalhes completos <i class="bi bi-arrow-up-right"></i></span>
-        <div class="project-stack">
-          ${p.stack.map(renderTechTag).join('')}
+  const items = PORTFOLIO_DATA.projects
+    .map((p, idx) => ({ ...p, _index: idx }))
+    .filter(p => activeFilter === "all" || p.category === activeFilter);
+
+  container.innerHTML = items.map(p => {
+    const isFeatured = p.featured && activeFilter === "all";
+    return `
+      <article class="project-card${isFeatured ? ' project-featured' : ''}" data-project-index="${p._index}" tabindex="0" role="button" aria-label="Ver detalhes de ${p.title}">
+        <div class="project-content">
+          <div class="project-top-meta">
+            ${isFeatured ? '<span class="featured-badge"><i class="bi bi-star-fill"></i> Projeto Principal</span>' : ''}
+            ${p.category ? `<span class="project-category-badge">${p.category}</span>` : ''}
+          </div>
+          <h3 class="project-card-title">${p.title}</h3>
+          <p class="project-desc project-desc-clamp">${p.desc}</p>
+          <span class="project-more-hint">Clique para ver detalhes completos <i class="bi bi-arrow-up-right"></i></span>
+          <div class="project-stack">
+            ${p.stack.map(renderTechTag).join('')}
+          </div>
+          <div class="project-links">
+            ${p.links ? p.links.map(l => `
+              <a href="${l.url}" target="_blank" class="btn btn-secondary btn-sm">
+                <i class="${l.icon || 'bi bi-github'}"></i> ${l.label}
+              </a>
+            `).join('') : ''}
+            ${p.github ? `
+              <a href="${p.github}" target="_blank" class="btn btn-secondary btn-sm">
+                <i class="bi bi-github"></i> Repositório
+              </a>
+            ` : ''}
+            ${p.demo ? `
+              <a href="${p.demo}" target="_blank" class="btn btn-primary btn-sm">
+                <i class="bi bi-box-arrow-up-right"></i> Ver Demo
+              </a>
+            ` : ''}
+          </div>
         </div>
-        <div class="project-links">
-          ${p.links ? p.links.map(l => `
-            <a href="${l.url}" target="_blank" class="btn btn-secondary btn-sm">
-              <i class="${l.icon || 'bi bi-github'}"></i> ${l.label}
-            </a>
-          `).join('') : ''}
-          ${p.github ? `
-            <a href="${p.github}" target="_blank" class="btn btn-secondary btn-sm">
-              <i class="bi bi-github"></i> Repositório
-            </a>
-          ` : ''}
-          ${p.demo ? `
-            <a href="${p.demo}" target="_blank" class="btn btn-primary btn-sm">
-              <i class="bi bi-box-arrow-up-right"></i> Ver Demo
-            </a>
-          ` : ''}
-        </div>
-      </div>
-    </article>
-  `).join('');
+      </article>
+    `;
+  }).join('');
 
   container.querySelectorAll(".project-card").forEach(card => {
     card.addEventListener("click", (e) => {
@@ -441,6 +459,23 @@ function renderProjects() {
         e.preventDefault();
         openProjectModal(Number(card.dataset.projectIndex));
       }
+    });
+  });
+}
+
+function setupProjectFilters() {
+  const filterBar = document.getElementById("projects-filter");
+  if (!filterBar) return;
+
+  filterBar.querySelectorAll(".filter-pill").forEach(btn => {
+    btn.addEventListener("click", () => {
+      filterBar.querySelectorAll(".filter-pill").forEach(b => {
+        b.classList.remove("active");
+        b.setAttribute("aria-selected", "false");
+      });
+      btn.classList.add("active");
+      btn.setAttribute("aria-selected", "true");
+      renderProjects(btn.dataset.filter);
     });
   });
 }
@@ -721,6 +756,28 @@ function setupTechTooltips() {
   window.addEventListener("scroll", hide, true);
 }
 
+function setupScrollReveal() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const targets = document.querySelectorAll(
+    ".section-header, .details-card, .skills-card, .project-card, .certificate-card, .event-card, .contact-card, .contact-form"
+  );
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-revealed");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
+
+  targets.forEach(el => {
+    el.classList.add("reveal-on-scroll");
+    observer.observe(el);
+  });
+}
+
 // Initialize Page
 function init() {
   setupFooterYear();
@@ -733,8 +790,10 @@ function init() {
   handleHeaderScroll();
   setupNavigationHighlight();
   setupMobileMenu();
+  setupProjectFilters();
   setupProjectModal();
   setupTechTooltips();
+  setupScrollReveal();
 }
 
 document.addEventListener("DOMContentLoaded", init);

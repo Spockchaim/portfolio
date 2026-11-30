@@ -1,7 +1,6 @@
 /* ==========================================================================
    DARK PETROLEUM TECH PORTFOLIO - STYLE SYSTEM
    ========================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500&display=swap');
 
 :root {
   /* Color Palette - Sophisticated Dark Petroleum Blue & Mint Teal */
@@ -41,7 +40,12 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+  border-radius: 6px;
 }
 
 html {
@@ -128,9 +132,9 @@ body {
    ========================================================================== */
 .container {
   width: 100%;
-  max-width: 1150px;
+  max-width: 1440px;
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 0 clamp(1.25rem, 3vw, 3rem);
 }
 
 /* Section Common Styles */
@@ -251,9 +255,9 @@ section {
 }
 
 .header-content {
-  max-width: 1150px;
+  max-width: 1440px;
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 0 clamp(1.25rem, 3vw, 3rem);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -529,7 +533,7 @@ section {
   color: var(--text-secondary);
   font-size: 1rem;
   margin-bottom: 1.25rem;
-  text-align: justify;
+  text-align: left;
 }
 
 .info-badges-grid {
@@ -657,15 +661,15 @@ section {
    ========================================================================== */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 2.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 1.75rem;
 }
 
 .skills-card {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: 24px;
-  padding: 2.5rem;
+  padding: 2rem;
   backdrop-filter: var(--glass-blur);
   box-shadow: var(--shadow-premium);
   transition: var(--transition-smooth);
@@ -680,14 +684,15 @@ section {
   display: flex;
   align-items: center;
   gap: 1rem;
-  margin-bottom: 2.5rem;
+  margin-bottom: 1.75rem;
   border-bottom: 1px solid var(--border-subtle);
-  padding-bottom: 1.5rem;
+  padding-bottom: 1.25rem;
 }
 
 .skills-icon-box {
   width: 45px;
   height: 45px;
+  flex-shrink: 0;
   background: rgba(var(--color-secondary-rgb), 0.1);
   border-radius: 12px;
   display: flex;
@@ -699,7 +704,7 @@ section {
 
 .skills-card-title {
   font-family: var(--font-headings);
-  font-size: 1.35rem;
+  font-size: 1.3rem;
   font-weight: 800;
   color: #fff;
 }
@@ -707,7 +712,7 @@ section {
 .skills-list {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1.15rem;
 }
 
 /* Skills cards item styling */
@@ -715,7 +720,7 @@ section {
   background: rgba(255, 255, 255, 0.02);
   border: 1px solid var(--border-subtle);
   border-radius: 16px;
-  padding: 1.25rem;
+  padding: 1.15rem 1.25rem;
   transition: var(--transition-smooth);
 }
 
@@ -729,12 +734,14 @@ section {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 0.5rem;
+  gap: 0.75rem;
+  margin-bottom: 0.55rem;
 }
 
 .skill-name {
   font-size: 0.95rem;
   font-weight: 700;
+  line-height: 1.35;
   color: var(--text-primary);
   display: inline-flex;
   align-items: center;
@@ -743,17 +750,20 @@ section {
 
 .tech-icon {
   font-size: 1.2rem;
+  flex-shrink: 0;
   color: var(--color-primary);
 }
 
 .skill-level-badge {
   font-family: var(--font-headings);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
   color: var(--color-accent);
   background: rgba(16, 185, 129, 0.1);
   border: 1px solid rgba(16, 185, 129, 0.2);
-  padding: 0.25rem 0.6rem;
+  padding: 0.25rem 0.65rem;
   border-radius: 50px;
 }
 
@@ -768,8 +778,8 @@ section {
    ========================================================================== */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-  gap: 2.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 1.75rem;
 }
 
 .project-card {
@@ -809,10 +819,10 @@ section {
 .project-desc {
   color: var(--text-secondary);
   font-size: 0.95rem;
-  line-height: 1.6;
-  margin-bottom: 2rem;
+  line-height: 1.65;
+  margin-bottom: 1.15rem;
   flex-grow: 1;
-  text-align: justify;
+  text-align: left;
 }
 
 .project-stack {
@@ -854,8 +864,8 @@ section {
    ========================================================================== */
 .certificates-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-  gap: 2.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 1.75rem;
 }
 
 .certificate-card {
@@ -1420,8 +1430,8 @@ body.modal-open {
 .modal-content {
   position: relative;
   width: 100%;
-  max-width: 680px;
-  max-height: 85vh;
+  max-width: 780px;
+  max-height: 86vh;
   overflow-y: auto;
   padding: 2.25rem;
   border-radius: 20px;
@@ -1627,4 +1637,139 @@ body.modal-open {
 .tech-tooltip.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+
+/* ==========================================================================
+   PROJECT FILTERS, FEATURED CARD, SCROLL REVEAL & CUSTOM SCROLLBAR
+   ========================================================================== */
+.projects-filter {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: -2.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.filter-pill {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 0.55rem 1.25rem;
+  border-radius: 50px;
+  cursor: pointer;
+  backdrop-filter: var(--glass-blur);
+  transition: var(--transition-fast);
+}
+
+.filter-pill:hover {
+  color: #fff;
+  border-color: rgba(var(--color-primary-rgb), 0.4);
+  background: rgba(var(--color-primary-rgb), 0.08);
+}
+
+.filter-pill.active {
+  color: #010a12;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  border-color: transparent;
+  box-shadow: 0 4px 18px rgba(var(--color-primary-rgb), 0.3);
+}
+
+.project-top-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.featured-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-headings);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #010a12;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  padding: 0.28rem 0.75rem;
+  border-radius: 50px;
+}
+
+.project-category-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  padding: 0.25rem 0.7rem;
+  border-radius: 50px;
+}
+
+.project-card.project-featured {
+  grid-column: 1 / -1;
+  border-color: rgba(var(--color-primary-rgb), 0.32);
+  background: linear-gradient(135deg, rgba(6, 33, 58, 0.85), rgba(0, 127, 140, 0.14));
+  box-shadow: var(--shadow-premium), 0 0 30px rgba(var(--color-primary-rgb), 0.12);
+}
+
+.project-card.project-featured .project-card-title {
+  font-size: 1.65rem;
+}
+
+.project-card.project-featured .project-links .btn {
+  flex: 0 1 auto;
+  min-width: 160px;
+}
+
+/* Scroll Reveal */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-on-scroll.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Custom Dark Petroleum Scrollbar */
+html,
+.modal-content {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(var(--color-primary-rgb), 0.45) rgba(1, 10, 18, 0.6);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(1, 10, 18, 0.7);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(var(--color-primary-rgb), 0.4);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(var(--color-primary-rgb), 0.75);
 }

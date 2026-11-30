@@ -37,16 +37,24 @@ Diferente de portfólios estáticos tradicionais, esta aplicação foi estrutura
 
 ```text
 .
-├── img/                    # Ativos visuais e fotografias do portfólio
-│   ├── profile.jpeg        # Foto de perfil
-│   ├── pybrasil2025.jpg    # Fotos dos eventos acadêmicos/comunidades
-│   ├── maratonaSJC.jpeg
-│   ├── pyday1.jpeg
-│   └── pyday2.jpeg
-├── index.html              # Estrutura principal da Landing Page
-├── script.js               # Renderização dinâmica, dados do portfólio e animações
-├── style.css               # Estilos globais, design tokens e responsividade
-└── README.md               # Documentação do projeto
+├── docs/                                   # Todos os documentos e ativos estáticos
+│   ├── curriculo/
+│   │   └── pedro-chaim-cv.pdf
+│   ├── certificados/
+│   │   ├── scrum-fgv.pdf
+│   │   └── escola-de-inovadores-cps.pdf
+│   └── imagens/
+│       ├── perfil/
+│       │   └── pedro-chaim.jpeg
+│       └── eventos/
+│           ├── python-brasil-2025.jpg
+│           ├── maratona-fatec-sjc.jpeg
+│           ├── pyday-sjc-01.jpeg
+│           └── pyday-sjc-02.jpeg
+├── index.html                              # Estrutura principal da Landing Page
+├── script.js                               # Renderização dinâmica, dados do portfólio e animações
+├── style.css                               # Estilos globais, design tokens e responsividade
+└── README.md                               # Documentação do projeto
 ```
 
 ---
