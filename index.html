@@ -5,29 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- Primary Meta Tags -->
-  <title>Pedro Chaim | Engenheiro de Software & Desenvolvedor Full-Stack</title>
-  <meta name="title" content="Pedro Chaim | Engenheiro de Software & Desenvolvedor Full-Stack">
-  <meta name="description" content="Portfólio de Pedro Chaim - Desenvolvedor de Software Multiplataforma (FATEC-SJC) e Engenheiro de Software em formação. Conheça meus projetos, habilidades, eventos e certificados.">
+  <title>Pedro Chaim | Desenvolvimento de Software</title>
+  <meta name="title" content="Pedro Chaim | Desenvolvimento de Software">
+  <meta name="description" content="Portfólio de Pedro Chaim — estudante de Desenvolvimento de Software Multiplataforma na FATEC-SJC. Projetos práticos, habilidades, certificados e eventos.">
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://spockchaim.github.io/portfolio/">
-  <meta property="og:title" content="Pedro Chaim | Engenheiro de Software & Desenvolvedor Full-Stack">
-  <meta property="og:description" content="Portfólio de Pedro Chaim - Desenvolvedor de Software Multiplataforma (FATEC-SJC) e Engenheiro de Software em formação. Conheça meus projetos, habilidades, eventos e certificados.">
+  <meta property="og:title" content="Pedro Chaim | Desenvolvimento de Software">
+  <meta property="og:description" content="Portfólio de Pedro Chaim — estudante de Desenvolvimento de Software Multiplataforma na FATEC-SJC. Projetos práticos, habilidades, certificados e eventos.">
   <meta property="og:image" content="https://spockchaim.github.io/portfolio/docs/imagens/perfil/pedro-chaim.jpeg">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:title" content="Pedro Chaim | Engenheiro de Software & Desenvolvedor Full-Stack">
-  <meta property="twitter:description" content="Portfólio de Pedro Chaim - Desenvolvedor de Software Multiplataforma (FATEC-SJC) e Engenheiro de Software em formação. Conheça meus projetos, habilidades, eventos e certificados.">
+  <meta property="twitter:title" content="Pedro Chaim | Desenvolvimento de Software">
+  <meta property="twitter:description" content="Portfólio de Pedro Chaim — estudante de Desenvolvimento de Software Multiplataforma na FATEC-SJC. Projetos práticos, habilidades, certificados e eventos.">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23010a12' stroke='%2300d2c4' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2300d2c4' font-family='monospace' font-weight='700' font-size='26'%3E%26lt;P/%26gt;%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141413'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F6F4EF' font-family='Georgia,serif' font-weight='600' font-size='28'%3EPC%3C/text%3E%3Ccircle cx='51' cy='46' r='4' fill='%23B8421B'/%3E%3C/svg%3E">
 
   <!-- Google Fonts & Icon Libraries -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
@@ -37,24 +37,12 @@
 </head>
 <body>
 
-  <!-- Background Glowing Blobs for Premium Depth -->
-  <div class="glow-bg-container">
-    <div class="glow-blob blob-1"></div>
-    <div class="glow-blob blob-2"></div>
-    <div class="glow-blob blob-3"></div>
-  </div>
-
   <!-- Header & Navigation -->
   <header class="header-container" id="main-header">
     <div class="header-content">
       <a href="#home" class="logo">
-        <span class="logo-accent">&lt;</span>P.Chaim<span class="logo-accent">/&gt;</span>
+        Pedro Chaim<span class="logo-dot">.</span>
       </a>
-      
-      <!-- Mobile Menu Toggle Button -->
-      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
-        <i class="bi bi-list"></i>
-      </button>
 
       <nav class="nav-menu" id="nav-menu">
         <a href="#home" class="nav-link active" data-section="home">Início</a>
@@ -66,9 +54,20 @@
         <a href="#contato" class="nav-link" data-section="contato">Contato</a>
       </nav>
 
-      <a href="https://wa.me/5512991583694?text=Olá%2C%20Pedro!" target="_blank" class="nav-cta d-none-mobile">
-        <i class="bi bi-whatsapp"></i> Fale Comigo
-      </a>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Alternar tema claro e escuro" title="Alternar entre Papel (Claro) e Grafite (Escuro)">
+          <i class="bi bi-moon-fill" id="theme-icon"></i>
+        </button>
+
+        <a href="https://wa.me/5512991583694?text=Olá%2C%20Pedro!" target="_blank" class="nav-cta d-none-mobile">
+          <i class="bi bi-whatsapp"></i> Fale Comigo
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -79,59 +78,54 @@
     <section id="home" class="hero-section">
       <div class="container hero-grid">
         <div class="hero-text-content">
-          <div class="badge-status">
-            <span class="pulse-indicator"></span>
-            Disponível para Projetos & Estágios
-          </div>
+          <p class="hero-kicker">
+            <span>São José dos Campos, SP</span>
+            <span class="kicker-sep">/</span>
+            <span>Disponível para Estágios &amp; Projetos</span>
+          </p>
           <h1 class="hero-title">
-            Criando Soluções com <span class="gradient-text">Código</span> &amp; <span class="gradient-text">Dados</span>
+            Construindo base em código através de <em>projetos reais</em>.
           </h1>
           <p class="hero-subtitle">
-            Estudante de Desenvolvimento de Software Multiplataforma na <strong>FATEC-SJC</strong>. Desenvolvedor Full-Stack focado em construir aplicações eficientes e analisar dados para transformar negócios.
+            Sou <strong>Pedro Chaim</strong>, estudante de Desenvolvimento de Software Multiplataforma na <strong>FATEC-SJC</strong>. Tenho focado meu aprendizado em projetos práticos da faculdade e em parceria com empresas — mexendo com Front-End, Back-End, APIs, bancos de dados e containers.
           </p>
           <div class="hero-actions">
             <a href="#projetos" class="btn btn-primary">
-              Ver Projetos <i class="bi bi-arrow-right-short"></i>
+              Explorar Projetos <i class="bi bi-arrow-down-short"></i>
             </a>
             <a href="docs/curriculo/pedro-chaim-cv.pdf" target="_blank" class="btn btn-secondary">
-              <i class="bi bi-file-earmark-pdf"></i> Baixar Currículo
+              <i class="bi bi-file-earmark-pdf"></i> Currículo (PDF)
             </a>
           </div>
         </div>
 
         <div class="hero-image-content">
-          <div class="profile-card-wrapper">
-            <div class="profile-card">
-              <div class="profile-img-wrapper">
-                <img src="docs/imagens/perfil/pedro-chaim.jpeg" alt="Pedro Chaim no palco do GDG São José dos Campos 2025" class="profile-img">
-                <span class="profile-photo-caption"><i class="bi bi-camera-fill"></i> GDG São José dos Campos · 2025</span>
+          <div class="profile-card">
+            <div class="profile-img-wrapper">
+              <img src="docs/imagens/perfil/pedro-chaim.jpeg" alt="Pedro Chaim no palco do GDG São José dos Campos 2025" class="profile-img">
+              <span class="profile-photo-caption"><i class="bi bi-camera-fill"></i> GDG São José dos Campos · 2025</span>
+            </div>
+            <div class="profile-card-badge">
+              <div class="profile-badge-header">
+                <div>
+                  <span class="badge-title">Pedro Chaim</span>
+                  <span class="badge-sub">DSM · FATEC São José dos Campos (2025 – 2028)</span>
+                </div>
               </div>
-              <div class="profile-card-badge">
-                <div class="profile-badge-header">
-                  <div class="profile-badge-icon">
-                    <i class="bi bi-code-slash"></i>
-                  </div>
-                  <div>
-                    <span class="badge-title">Pedro Chaim</span>
-                    <span class="badge-sub">DSM · FATEC São José dos Campos (2025 – 2028)</span>
-                  </div>
-                </div>
-                <div class="profile-card-stack">
-                  <span class="profile-stack-chip" data-tooltip="APIs REST, Spring Boot, Spring Security, JWT e JPA em Java.">Java &amp; Spring</span>
-                  <span class="profile-stack-chip" data-tooltip="Interfaces reativas e dashboards modernos com React, TypeScript e Tailwind CSS.">React &amp; TS</span>
-                  <span class="profile-stack-chip" data-tooltip="FastAPI, Flask, Pandas, Plotly e aplicações de IA com DSPy, Gemma e Whisper.">Python &amp; IA</span>
-                  <span class="profile-stack-chip" data-tooltip="Containerização e orquestração multi-container com Docker e Docker Compose.">Docker</span>
-                </div>
-                <div class="profile-badge-footer">
-                  <span class="profile-location"><i class="bi bi-geo-alt-fill"></i> São José dos Campos, SP</span>
-                  <div class="profile-quick-links">
-                    <a href="https://github.com/Spockchaim" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                    <a href="https://www.linkedin.com/in/pedrochaim/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                  </div>
+              <div class="profile-card-stack">
+                <span class="profile-stack-chip" data-tooltip="APIs REST, Spring Boot, Spring Security, JWT e JPA em Java.">Java &amp; Spring</span>
+                <span class="profile-stack-chip" data-tooltip="Interfaces reativas e dashboards modernos com React, TypeScript e Tailwind CSS.">React &amp; TS</span>
+                <span class="profile-stack-chip" data-tooltip="FastAPI, Flask, Pandas, Plotly e aplicações de IA com DSPy, Gemma e Whisper.">Python &amp; IA</span>
+                <span class="profile-stack-chip" data-tooltip="Containerização e orquestração multi-container com Docker e Docker Compose.">Docker</span>
+              </div>
+              <div class="profile-badge-footer">
+                <span class="profile-location"><i class="bi bi-geo-alt"></i> São José dos Campos, SP</span>
+                <div class="profile-quick-links">
+                  <a href="https://github.com/Spockchaim" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                  <a href="https://www.linkedin.com/in/pedrochaim/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
                 </div>
               </div>
             </div>
-            <div class="card-glow-decoration"></div>
           </div>
         </div>
       </div>
@@ -141,22 +135,21 @@
     <section id="sobre" class="about-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tagline">Quem Sou</span>
+          <span class="section-tagline">01 / Quem Sou</span>
           <h2 class="section-title">Sobre Mim</h2>
-          <div class="section-line"></div>
         </div>
 
         <div class="about-grid">
           <div class="about-text-column">
-            <h3 class="about-greeting">Olá, eu sou o <span class="gradient-text">Pedro Chaim</span>!</h3>
+            <h3 class="about-greeting">Um pouco da minha <em>trajetória</em>.</h3>
             <p class="about-p">
-              Desde pequeno sou apaixonado por tecnologias e atualmente sou estudante de <strong>Desenvolvimento de Software Multiplataforma</strong> em busca de oportunidades na área de desenvolvimento de software ou análise de dados.
+              Antes de entrar para tecnologia, trabalhei na área comercial e administrativa e cursei <strong>Gestão Empresarial</strong> na FATEC, até decidir migrar de vez para desenvolvimento de software.
             </p>
             <p class="about-p">
-              Minha trajetória inicial começou nas áreas comercial e administrativa, o que me proporcionou uma forte visão analítica e de negócios. Essa experiência hoje atua como um diferencial, permitindo que eu entenda as dores reais do cliente e desenvolva soluções que geram valor direto.
+              Essa bagagem fora de TI acabou ajudando bastante nos projetos da faculdade: facilita entender a regra de negócio, conversar com clientes reais e não perder de vista o problema que o sistema precisa resolver.
             </p>
             <p class="about-p">
-              Decidi seguir minha paixão e me especializar em engenharia de software e ciência de dados na FATEC São José dos Campos. Dedico-me a aprender continuamente e criar código limpo, modular e de alto desempenho.
+              Hoje curso <strong>Desenvolvimento de Software Multiplataforma</strong> na FATEC São José dos Campos e busco minha primeira oportunidade de estágio ou dev júnior para aprender em um time de produto e evoluir no dia a dia.
             </p>
             
             <div class="info-badges-grid">
@@ -165,11 +158,11 @@
                 <span class="info-badge-lbl">Linguagens</span>
               </div>
               <div class="info-badge">
-                <span class="info-badge-val">07+</span>
-                <span class="info-badge-lbl">Projetos</span>
+                <span class="info-badge-val">07</span>
+                <span class="info-badge-lbl">Projetos Selecionados</span>
               </div>
               <div class="info-badge">
-                <span class="info-badge-val">06+</span>
+                <span class="info-badge-val">06</span>
                 <span class="info-badge-lbl">Certificações</span>
               </div>
             </div>
@@ -180,30 +173,30 @@
               <h3 class="details-title">Resumo Profissional</h3>
               <ul class="details-list">
                 <li>
-                  <i class="bi bi-mortarboard-fill"></i>
+                  <i class="bi bi-mortarboard"></i>
                   <div>
-                    <strong>Graduação:</strong>
-                    <span>DSM na FATEC São José dos Campos (Previsão 2028)</span>
+                    <strong>Graduação</strong>
+                    <span>DSM — FATEC São José dos Campos (2025 – 2028)</span>
                   </div>
                 </li>
                 <li>
-                  <i class="bi bi-geo-alt-fill"></i>
+                  <i class="bi bi-geo-alt"></i>
                   <div>
-                    <strong>Localização:</strong>
+                    <strong>Localização</strong>
                     <span>São José dos Campos, SP</span>
                   </div>
                 </li>
                 <li>
-                  <i class="bi bi-briefcase-fill"></i>
+                  <i class="bi bi-briefcase"></i>
                   <div>
-                    <strong>Foco:</strong>
-                    <span>Desenvolvimento Back-End, Front-End &amp; Ciência de Dados</span>
+                    <strong>Foco</strong>
+                    <span>Desenvolvimento Web (Back-End / Full-Stack) &amp; Dados</span>
                   </div>
                 </li>
                 <li>
-                  <i class="bi bi-envelope-fill"></i>
+                  <i class="bi bi-envelope"></i>
                   <div>
-                    <strong>E-mail:</strong>
+                    <strong>E-mail</strong>
                     <span>pedro.chaim@outlook.com</span>
                   </div>
                 </li>
@@ -224,13 +217,12 @@
     <section id="habilidades" class="skills-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tagline">Competências</span>
-          <h2 class="section-title">Minhas Habilidades</h2>
-          <div class="section-line"></div>
+          <span class="section-tagline">02 / Competências</span>
+          <h2 class="section-title">Stack &amp; Habilidades</h2>
         </div>
 
         <div class="skills-grid" id="skills-container">
-          <!-- Rendered dynamically from script.js to keep data separate and clean -->
+          <!-- Rendered dynamically from script.js -->
         </div>
       </div>
     </section>
@@ -238,17 +230,18 @@
     <!-- 4. Projetos Section -->
     <section id="projetos" class="projects-section">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tagline">Portfólio</span>
-          <h2 class="section-title">Projetos Destacados</h2>
-          <div class="section-line"></div>
-        </div>
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-tagline">03 / Portfólio</span>
+            <h2 class="section-title">Projetos Selecionados</h2>
+          </div>
 
-        <div class="projects-filter" id="projects-filter" role="tablist" aria-label="Filtrar projetos por área">
-          <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">Todos</button>
-          <button type="button" class="filter-pill" data-filter="Full-Stack" role="tab" aria-selected="false">Full-Stack</button>
-          <button type="button" class="filter-pill" data-filter="Back-End" role="tab" aria-selected="false">Back-End &amp; Microsserviços</button>
-          <button type="button" class="filter-pill" data-filter="IA & Dados" role="tab" aria-selected="false">IA &amp; Dados</button>
+          <div class="projects-filter" id="projects-filter" role="tablist" aria-label="Filtrar projetos por área">
+            <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button type="button" class="filter-pill" data-filter="Full-Stack" role="tab" aria-selected="false">Full-Stack</button>
+            <button type="button" class="filter-pill" data-filter="Back-End" role="tab" aria-selected="false">Back-End &amp; Microsserviços</button>
+            <button type="button" class="filter-pill" data-filter="IA & Dados" role="tab" aria-selected="false">IA &amp; Dados</button>
+          </div>
         </div>
 
         <div class="projects-grid" id="projects-container">
@@ -261,9 +254,8 @@
     <section id="certificados" class="certificates-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tagline">Conhecimento</span>
+          <span class="section-tagline">04 / Formação Complementar</span>
           <h2 class="section-title">Cursos &amp; Certificados</h2>
-          <div class="section-line"></div>
         </div>
 
         <div class="certificates-grid" id="certificates-container">
@@ -276,9 +268,8 @@
     <section id="eventos" class="events-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tagline">Comunidade</span>
+          <span class="section-tagline">05 / Comunidade</span>
           <h2 class="section-title">Eventos &amp; Workshops</h2>
-          <div class="section-line"></div>
         </div>
 
         <div class="events-grid" id="events-container">
@@ -291,22 +282,21 @@
     <section id="contato" class="contact-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tagline">Vamos Conversar</span>
-          <h2 class="section-title">Contato</h2>
-          <div class="section-line"></div>
+          <span class="section-tagline">06 / Contato</span>
+          <h2 class="section-title">Vamos Conversar</h2>
         </div>
 
         <div class="contact-grid">
           <div class="contact-info-column">
-            <h3 class="contact-heading">Tem um projeto em mente ou deseja fazer um convite?</h3>
+            <h3 class="contact-heading">Bora conversar?</h3>
             <p class="contact-text">
-              Estou sempre aberto a novas oportunidades na área de tecnologia, seja para desenvolvimento fullstack, backend, mobile Android ou análise de dados. Fique à vontade para me enviar uma mensagem direta ou entrar em contato através das minhas redes sociais.
+              Estou procurando oportunidades de estágio ou posição júnior em desenvolvimento web, back-end ou dados. Se quiser falar sobre alguma vaga, projeto ou apenas trocar uma ideia, pode mandar mensagem por aqui ou me chamar no LinkedIn/WhatsApp.
             </p>
 
             <div class="contact-cards">
               <a href="mailto:pedro.chaim@outlook.com" class="contact-card">
                 <div class="contact-icon-box">
-                  <i class="bi bi-envelope-at-fill"></i>
+                  <i class="bi bi-envelope"></i>
                 </div>
                 <div>
                   <span class="contact-card-title">E-mail</span>
@@ -341,7 +331,7 @@
               <div class="form-group-row">
                 <div class="form-group">
                   <label for="name">Seu Nome</label>
-                  <input type="text" id="name" name="name" placeholder="Pedro Silva" required>
+                  <input type="text" id="name" name="name" placeholder="Nome completo" required>
                 </div>
                 <div class="form-group">
                   <label for="email">Seu E-mail</label>
@@ -353,7 +343,7 @@
                 <textarea id="message" name="message" rows="6" placeholder="Olá Pedro, gostaria de conversar sobre uma oportunidade..." required></textarea>
               </div>
               <button type="submit" class="btn btn-primary btn-submit">
-                Enviar Mensagem <i class="bi bi-send-fill"></i>
+                Enviar Mensagem <i class="bi bi-arrow-right"></i>
               </button>
             </form>
           </div>
@@ -368,9 +358,9 @@
     <div class="container footer-content">
       <div class="footer-left">
         <span class="logo">
-          <span class="logo-accent">&lt;</span>P.Chaim<span class="logo-accent">/&gt;</span>
+          Pedro Chaim<span class="logo-dot">.</span>
         </span>
-        <p class="footer-desc">Construindo soluções robustas e transformando ideias em código funcional.</p>
+        <p class="footer-desc">Portfólio de estudos e projetos práticos — FATEC São José dos Campos.</p>
       </div>
       <div class="footer-right">
         <div class="footer-links">
@@ -381,7 +371,7 @@
           <a href="#certificados">Certificados</a>
           <a href="#eventos">Eventos</a>
         </div>
-        <p class="copyright">&copy; <span id="year">2026</span> Pedro Chaim. Todos os direitos reservados.</p>
+        <p class="copyright">&copy; <span id="year">2026</span> Pedro Chaim.</p>
       </div>
     </div>
   </footer>

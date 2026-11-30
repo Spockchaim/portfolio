@@ -14,12 +14,12 @@ Diferente de portfólios estáticos tradicionais, esta aplicação foi estrutura
 
 ### ✨ Principais Recursos Visuais & UX
 
-- **Aparência Dark Petroleum Blue:** Fundo azul petróleo profundo (`#010a12`) com detalhes em teal (`#00d2c4`) e efeitos de profundidade gerados por blobs de gradiente flutuantes.
-- **Glassmorphism:** Cards e barra de navegação com efeitos de vidro translúcido (`backdrop-filter: blur`).
+- **Identidade Editorial (Papel & Tinta / Grafite Fosco):** Tema claro editorial (`#F6F4EF` + terracota `#B8421B`) com alternância para tema escuro grafite fosco (`#111214`), tipografia `Newsreader` + `Plus Jakarta Sans` + `JetBrains Mono`.
+- **Modais, Tooltips & Lightbox:** Modal completo de projetos (*Desafio / Solução / Participação* + *Hard e Soft Skills*), tooltips flutuantes nas tecnologias, filtros por área e lightbox fullscreen para fotos de eventos.
 - **Conteúdo Dinâmico:** Habilidades, projetos (do 1º ao 3º semestre da FATEC-SJC), certificados e eventos renderizados dinamicamente a partir de `script.js`.
-- **Navegação Inteligente:** Cabeçalho flutuante que encolhe no scroll e destaca automaticamente a seção ativa conforme o usuário navega na página (`IntersectionObserver`).
-- **Responsividade Total:** Adaptado perfeitamente para dispositivos móveis, tablets e telas widescreen, com menu mobile otimizado (hambúrguer).
-- **Sem Dependência de Servidor:** Funciona 100% no navegador (client-side), facilitando o deploy instantâneo em plataformas gratuitas como GitHub Pages, Vercel ou Netlify.
+- **Navegação Inteligente:** Cabeçalho fixo que destaca automaticamente a seção ativa conforme o scroll (`IntersectionObserver`).
+- **Responsividade Total:** Adaptado para dispositivos móveis, tablets e telas widescreen, com menu mobile (hambúrguer).
+- **Sem Dependência de Servidor:** Funciona 100% no navegador (client-side), publicado direto no GitHub Pages.
 
 ---
 
